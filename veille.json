@@ -1,7 +1,31 @@
 {
-  "maj": "2026-11-27T15:44:09.643738+00:00",
+  "maj": "2026-11-28T14:40:06.782914+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "pCloud confirms password manager hack after suspicious login alerts",
+      "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "resume": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+      "date": "2026-11-27T14:26:04-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "New Boston Scientific data breach exposes personal, medical info",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "resume": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "date": "2026-11-27T13:57:42-05:00",
+      "source": "BleepingComputer",
+      "score": 3
+    },
+    {
+      "titre": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "lien": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "resume": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
+      "date": "2026-11-27T12:06:13-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
     {
       "titre": "US Air Force cloud platform reportedly hacked in latest federal breach",
       "lien": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",

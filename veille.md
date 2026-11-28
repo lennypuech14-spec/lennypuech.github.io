@@ -1,4 +1,25 @@
-# Veille du 27/11/2026 : ransomwares et résilience
+# Veille du 28/11/2026 : ransomwares et résilience
+
+## pCloud confirms password manager hack after suspicious login alerts
+- Source : BleepingComputer (27/11/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/
+
+The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
+
+## New Boston Scientific data breach exposes personal, medical info
+- Source : BleepingComputer (27/11/2026)
+- Pertinence : 3
+- Lien : https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/
+
+Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]
+
+## Unpatched Cacti zero-day with public PoC gives remote code execution
+- Source : BleepingComputer (27/11/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/
+
+A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]
 
 ## US Air Force cloud platform reportedly hacked in latest federal breach
 - Source : BleepingComputer (27/11/2026)
