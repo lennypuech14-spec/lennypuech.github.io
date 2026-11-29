@@ -1,4 +1,4 @@
-# Veille du 28/11/2026 : ransomwares et résilience
+# Veille du 29/11/2026 : ransomwares et résilience
 
 ## pCloud confirms password manager hack after suspicious login alerts
 - Source : BleepingComputer (27/11/2026)
