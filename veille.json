@@ -1,7 +1,55 @@
 {
-  "maj": "2026-11-29T14:40:24.848625+00:00",
+  "maj": "2026-11-30T17:38:16.614963+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "resume": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit",
+      "date": "2026-11-30T20:46:38+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "date": "2026-11-30T08:08:08-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "lien": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "resume": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
+      "date": "2026-11-30T12:00:00+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "lien": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "resume": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
+      "date": "2026-11-30T08:22:53+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "resume": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carrie",
+      "date": "2026-11-30T11:16:07+05:30",
+      "source": "The Hacker News",
+      "score": 4
+    },
+    {
+      "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "date": "2026-11-30T00:00:00+00:00",
+      "source": "CERT-FR (avis)",
+      "score": 2
+    },
     {
       "titre": "pCloud confirms password manager hack after suspicious login alerts",
       "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -41,14 +89,6 @@
       "date": "2026-11-27T11:00:00+00:00",
       "source": "SecurityWeek",
       "score": 7
-    },
-    {
-      "titre": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "resume": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "date": "2026-11-27T03:06:58-05:00",
-      "source": "BleepingComputer",
-      "score": 2
     },
     {
       "titre": "Hex Package Manager Warns of Potential Data Breach",
@@ -113,14 +153,6 @@
       "date": "2026-11-26T13:04:06+00:00",
       "source": "SecurityWeek",
       "score": 2
-    },
-    {
-      "titre": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "lien": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-      "resume": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .",
-      "date": "2026-11-26T11:35:25+00:00",
-      "source": "SecurityWeek",
-      "score": 3
     },
     {
       "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
@@ -267,14 +299,6 @@
       "score": 6
     },
     {
-      "titre": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-      "lien": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-      "resume": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplet",
-      "date": "2026-11-20T23:27:20+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Germ Network infects Android, but in a good way",
       "lien": "https://www.theregister.com/security/2026/11/20/germ-network-infects-android-but-in-a-good-way/5311186",
       "resume": "Bluesky's preferred encrypted messaging app allows multiple identities without tying you to a phone number",
@@ -305,14 +329,6 @@
       "date": "2026-11-19T12:45:00+01:00",
       "source": "The Register (sécurité)",
       "score": 2
-    },
-    {
-      "titre": "Cyber insurers now want proof you can actually recover",
-      "lien": "https://www.theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325",
-      "resume": "PARTNER CONTENT: As carriers tighten underwriting, a backup job marked green is no longer enough. Here’s the evidence underwriters expect",
-      "date": "2026-11-18T17:00:00+01:00",
-      "source": "The Register (sécurité)",
-      "score": 3
     },
     {
       "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",

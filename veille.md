@@ -1,4 +1,46 @@
-# Veille du 29/11/2026 : ransomwares et résilience
+# Veille du 30/11/2026 : ransomwares et résilience
+
+## ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
+- Source : The Hacker News (30/11/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
+
+A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit
+
+## Insurance provider Pacific Blue Cross investigates cyberattack
+- Source : BleepingComputer (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
+
+Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]
+
+## Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask
+- Source : SecurityWeek (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/
+
+Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .
+
+## UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack
+- Source : SecurityWeek (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/
+
+The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .
+
+## Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+- Source : The Hacker News (30/11/2026)
+- Pertinence : 4
+- Lien : https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
+
+A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carrie
+
+## Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)
+- Source : CERT-FR (avis) (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/
+
+Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.
 
 ## pCloud confirms password manager hack after suspicious login alerts
 - Source : BleepingComputer (27/11/2026)
@@ -34,13 +76,6 @@ Hackers have reportedly breached the US Air Force's Cloud One computing platform
 - Lien : https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
 
 Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared 
-
-## New NFS2ROOT Linux flaw can let attackers gain root privileges
-- Source : BleepingComputer (27/11/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/
-
-​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]
 
 ## Hex Package Manager Warns of Potential Data Breach
 - Source : SecurityWeek (27/11/2026)
@@ -97,13 +132,6 @@ Never put the backup server in the same Windows domain as production
 - Lien : https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/
 
 Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .
-
-## Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks
-- Source : SecurityWeek (26/11/2026)
-- Pertinence : 3
-- Lien : https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/
-
-Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .
 
 ## Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation
 - Source : The Hacker News (26/11/2026)
@@ -231,13 +259,6 @@ Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET
 
 The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p
 
-## WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams
-- Source : The Hacker News (20/11/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html
-
-Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplet
-
 ## Germ Network infects Android, but in a good way
 - Source : The Register (sécurité) (20/11/2026)
 - Pertinence : 2
@@ -265,13 +286,6 @@ Ransomware group sets a deadline for the chipmaker to pay up - or see its data l
 - Lien : https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979
 
 Minister calls notification delay 'not acceptable' after October attack on Irish banking player Wellington IT came to light in November
-
-## Cyber insurers now want proof you can actually recover
-- Source : The Register (sécurité) (18/11/2026)
-- Pertinence : 3
-- Lien : https://www.theregister.com/security/2026/11/18/partner-content-cyber-insurers-now-want-proof-you-can-actually-recover/5309325
-
-PARTNER CONTENT: As carriers tighten underwriting, a backup job marked green is no longer enough. Here’s the evidence underwriters expect
 
 ## Vulnérabilité dans Oracle Java SE (18 novembre 2026)
 - Source : CERT-FR (alertes) (18/11/2026)
