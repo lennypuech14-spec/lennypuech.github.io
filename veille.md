@@ -1,4 +1,95 @@
-# Veille du 30/11/2026 : ransomwares et résilience
+# Veille du 02/12/2026 : ransomwares et résilience
+
+## UK probes suspected AI-powered cyberattack on pensions department
+- Source : BleepingComputer (01/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/
+
+The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]
+
+## Anthropic cryptography disclosure draws backlash after RSA panic
+- Source : BleepingComputer (01/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/
+
+Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]
+
+## Why the Service Desk Must Rethink Identity Verification
+- Source : BleepingComputer (01/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/
+
+AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation att
+
+## Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC
+- Source : SecurityWeek (01/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/
+
+The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .
+
+## Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline
+- Source : SecurityWeek (01/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/
+
+The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .
+
+## Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
+- Source : The Hacker News (01/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+
+Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which
+
+## Phew! AI hasn’t broken encryption and thrown the world into chaos
+- Source : The Register (sécurité) (01/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561
+
+After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards
+
+## Turnitin confirms student data exposed in education platform breach
+- Source : BleepingComputer (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
+
+Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]
+
+## Cyberattaque en Tchéquie : trois services publics suspendus
+- Source : ZATAZ (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/
+
+Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.
+
+## pCloud Says Hackers Accessed Encrypted Password Manager Data
+- Source : SecurityWeek (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/
+
+pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .
+
+## CHU de Bordeaux : le pirate diffuse les données volées
+- Source : ZATAZ (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/
+
+ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier universitaire de Bordeaux prend une nouvelle dimension ce 30 n
+
+## Cyberattaque à la DSAC, fuite de données de paiement
+- Source : ZATAZ (30/11/2026)
+- Pertinence : 3
+- Lien : https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/
+
+Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.
+
+## Alabama, le portail des retraites coupé par précaution
+- Source : ZATAZ (30/11/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/
+
+Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.
 
 ## ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
 - Source : The Hacker News (30/11/2026)
@@ -6,27 +97,6 @@
 - Lien : https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
 
 A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit
-
-## Insurance provider Pacific Blue Cross investigates cyberattack
-- Source : BleepingComputer (30/11/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
-
-Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]
-
-## Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask
-- Source : SecurityWeek (30/11/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/
-
-Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .
-
-## UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack
-- Source : SecurityWeek (30/11/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/
-
-The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .
 
 ## Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
 - Source : The Hacker News (30/11/2026)
@@ -42,55 +112,6 @@ A critical security flaw has been disclosed in the Erlang/Open Telecom Platform 
 
 Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.
 
-## pCloud confirms password manager hack after suspicious login alerts
-- Source : BleepingComputer (27/11/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/
-
-The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
-
-## New Boston Scientific data breach exposes personal, medical info
-- Source : BleepingComputer (27/11/2026)
-- Pertinence : 3
-- Lien : https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/
-
-Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]
-
-## Unpatched Cacti zero-day with public PoC gives remote code execution
-- Source : BleepingComputer (27/11/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/
-
-A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]
-
-## US Air Force cloud platform reportedly hacked in latest federal breach
-- Source : BleepingComputer (27/11/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/
-
-Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
-
-## In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities
-- Source : SecurityWeek (27/11/2026)
-- Pertinence : 7
-- Lien : https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
-
-Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared 
-
-## Hex Package Manager Warns of Potential Data Breach
-- Source : SecurityWeek (27/11/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/
-
-A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .
-
-## SAP Confirms Cyberattack, Source Code Reportedly Compromised
-- Source : SecurityWeek (27/11/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/
-
-SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .
-
 ## Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
 - Source : The Hacker News (27/11/2026)
 - Pertinence : 2
@@ -104,13 +125,6 @@ Attackers using AI agents have broken into computer systems at Swiss organizatio
 - Lien : https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
 
 Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL a
-
-## FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’
-- Source : SecurityWeek (26/11/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/
-
-FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .
 
 ## Wyoming uranium operation shuts down after cyberattack
 - Source : The Register (sécurité) (26/11/2026)
@@ -126,19 +140,12 @@ Peninsula Energy says plant and wellfield control systems were affected, with no
 
 Never put the backup server in the same Windows domain as production
 
-## Critical Juniper Session Smart Conductor Flaw Exploited in Attacks
-- Source : SecurityWeek (26/11/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/
-
-Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .
-
 ## Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation
 - Source : The Hacker News (26/11/2026)
 - Pertinence : 2
 - Lien : https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
 
-Drupal has warned of a new "highly critical" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. 
+Drupal has warned of a new "highly critical" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. 
 
 ## Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)
 - Source : CERT-FR (avis) (26/11/2026)
@@ -203,13 +210,6 @@ A threat cluster previously assessed to be affiliated with the ShinyHunters exto
 
 EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly
 
-## Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions
-- Source : The Hacker News (23/11/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html
-
-A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code. The vulnerability, tracked as CVE-2026-134814 (CVSS score: 9.2 / 8.1), is a case of code injection impacting bi
-
 ## Norway links energy firm cyberattacks to critical Azure API Management flaw
 - Source : The Register (sécurité) (23/11/2026)
 - Pertinence : 2
@@ -217,75 +217,12 @@ A critical security flaw has been disclosed in the popular binary-parser library
 
 Microsoft says mitigation is in place, but admins must investigate possible compromise and rotate secrets
 
-## N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation
-- Source : The Hacker News (23/11/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html
-
-N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) flaw.
-
-## BlackHat Sector : une IA offensive à louer pour 500 €
-- Source : ZATAZ (23/11/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/
-
-BlackHat Sector commercialise une IA offensive après des cyberattaques revendiquées contre des sociétés françaises.
-
-## Cyberattaque contre AAAEP : 585 000 personnes exposées ?
-- Source : ZATAZ (23/11/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/
-
-AAAEP visée par BlackHatSect0r : 585 000 personnes potentiellement concernées, données psychotechniques et appels exposés.
-
-## BlackHatSect0r : phishing bancaire, extorsion et industrie
-- Source : ZATAZ (23/11/2026)
-- Pertinence : 5
-- Lien : https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/
-
-BlackHatSect0r associe phishing bancaire, extorsion, destruction de sauvegardes et interfaces industrielles exposées.
-
-## Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE
-- Source : The Hacker News (23/11/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html
-
-Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf ("Idunno.AntiCsrf.dll") following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914,
-
 ## CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 - Source : Krebs on Security (21/11/2026)
 - Pertinence : 6
 - Lien : https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
 
 The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p
-
-## Germ Network infects Android, but in a good way
-- Source : The Register (sécurité) (20/11/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/11/20/germ-network-infects-android-but-in-a-good-way/5311186
-
-Bluesky's preferred encrypted messaging app allows multiple identities without tying you to a phone number
-
-## Chase, Visa, Mastercard confirm third-party cyberattacks that may have exposed customers' info
-- Source : The Register (sécurité) (19/11/2026)
-- Pertinence : 3
-- Lien : https://www.theregister.com/security/2026/11/19/chase-visa-mastercard-confirm-third-party-cyberattacks-that-may-have-exposed-customers-info/5311175
-
-First service outages, then data breaches…what's next?!
-
-## Nvidia adds possible hack to list of very bad things under investigation
-- Source : The Register (sécurité) (19/11/2026)
-- Pertinence : 5
-- Lien : https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153
-
-Ransomware group sets a deadline for the chipmaker to pay up - or see its data leaked
-
-## Cyberattack on service provider exposes payee data at 40 Irish credit unions
-- Source : The Register (sécurité) (19/11/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979
-
-Minister calls notification delay 'not acceptable' after October attack on Irish banking player Wellington IT came to light in November
 
 ## Vulnérabilité dans Oracle Java SE (18 novembre 2026)
 - Source : CERT-FR (alertes) (18/11/2026)

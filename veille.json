@@ -1,37 +1,117 @@
 {
-  "maj": "2026-11-30T17:38:16.614963+00:00",
+  "maj": "2026-12-02T00:36:45.123780+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "UK probes suspected AI-powered cyberattack on pensions department",
+      "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "resume": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "date": "2026-12-01T14:59:41-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "resume": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "date": "2026-12-01T12:50:15-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Why the Service Desk Must Rethink Identity Verification",
+      "lien": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "resume": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation att",
+      "date": "2026-12-01T10:01:11-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "lien": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "resume": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+      "date": "2026-12-01T13:17:08+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "lien": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "resume": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
+      "date": "2026-12-01T11:11:46+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "resume": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which",
+      "date": "2026-12-01T11:50:22+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+      "lien": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "resume": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
+      "date": "2026-12-01T05:19:46+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
+    {
+      "titre": "Turnitin confirms student data exposed in education platform breach",
+      "lien": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "resume": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "date": "2026-11-30T16:26:26-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Cyberattaque en Tchéquie : trois services publics suspendus",
+      "lien": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+      "resume": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
+      "date": "2026-11-30T19:07:09+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "lien": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "resume": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
+      "date": "2026-11-30T18:55:41+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "CHU de Bordeaux : le pirate diffuse les données volées",
+      "lien": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
+      "resume": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier universitaire de Bordeaux prend une nouvelle dimension ce 30 n",
+      "date": "2026-11-30T18:39:56+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "Cyberattaque à la DSAC, fuite de données de paiement",
+      "lien": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
+      "resume": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
+      "date": "2026-11-30T18:20:08+00:00",
+      "source": "ZATAZ",
+      "score": 3
+    },
+    {
+      "titre": "Alabama, le portail des retraites coupé par précaution",
+      "lien": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
+      "resume": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
+      "date": "2026-11-30T18:00:12+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
     {
       "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
       "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "resume": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's securit",
       "date": "2026-11-30T20:46:38+05:30",
       "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "date": "2026-11-30T08:08:08-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "lien": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-      "resume": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
-      "date": "2026-11-30T12:00:00+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "lien": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-      "resume": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-      "date": "2026-11-30T08:22:53+00:00",
-      "source": "SecurityWeek",
       "score": 2
     },
     {
@@ -51,62 +131,6 @@
       "score": 2
     },
     {
-      "titre": "pCloud confirms password manager hack after suspicious login alerts",
-      "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "resume": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "date": "2026-11-27T14:26:04-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "New Boston Scientific data breach exposes personal, medical info",
-      "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "resume": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "date": "2026-11-27T13:57:42-05:00",
-      "source": "BleepingComputer",
-      "score": 3
-    },
-    {
-      "titre": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "lien": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "resume": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "date": "2026-11-27T12:06:13-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "lien": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "resume": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "date": "2026-11-27T10:09:40-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "lien": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "resume": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared ",
-      "date": "2026-11-27T11:00:00+00:00",
-      "source": "SecurityWeek",
-      "score": 7
-    },
-    {
-      "titre": "Hex Package Manager Warns of Potential Data Breach",
-      "lien": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-      "resume": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
-      "date": "2026-11-27T07:44:49+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "lien": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "resume": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
-      "date": "2026-11-27T07:36:14+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
       "titre": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
       "lien": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
       "resume": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two o",
@@ -120,14 +144,6 @@
       "resume": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL a",
       "date": "2026-11-27T11:18:20+05:30",
       "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "lien": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-      "resume": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .",
-      "date": "2026-11-26T17:06:55+00:00",
-      "source": "SecurityWeek",
       "score": 2
     },
     {
@@ -147,17 +163,9 @@
       "score": 3
     },
     {
-      "titre": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "lien": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-      "resume": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .",
-      "date": "2026-11-26T13:04:06+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
       "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
       "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "resume": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. ",
+      "resume": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. ",
       "date": "2026-11-26T12:32:34+05:30",
       "source": "The Hacker News",
       "score": 2
@@ -235,59 +243,11 @@
       "score": 2
     },
     {
-      "titre": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-      "lien": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-      "resume": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code. The vulnerability, tracked as CVE-2026-134814 (CVSS score: 9.2 / 8.1), is a case of code injection impacting bi",
-      "date": "2026-11-23T18:52:20+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Norway links energy firm cyberattacks to critical Azure API Management flaw",
       "lien": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598",
       "resume": "Microsoft says mitigation is in place, but admins must investigate possible compromise and rotate secrets",
       "date": "2026-11-23T13:29:00+01:00",
       "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
-      "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-      "lien": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-      "resume": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) flaw.",
-      "date": "2026-11-23T17:58:09+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "BlackHat Sector : une IA offensive à louer pour 500 €",
-      "lien": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
-      "resume": "BlackHat Sector commercialise une IA offensive après des cyberattaques revendiquées contre des sociétés françaises.",
-      "date": "2026-11-23T10:29:10+00:00",
-      "source": "ZATAZ",
-      "score": 2
-    },
-    {
-      "titre": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-      "lien": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-      "resume": "AAAEP visée par BlackHatSect0r : 585 000 personnes potentiellement concernées, données psychotechniques et appels exposés.",
-      "date": "2026-11-23T10:19:58+00:00",
-      "source": "ZATAZ",
-      "score": 2
-    },
-    {
-      "titre": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-      "lien": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-      "resume": "BlackHatSect0r associe phishing bancaire, extorsion, destruction de sauvegardes et interfaces industrielles exposées.",
-      "date": "2026-11-23T09:51:37+00:00",
-      "source": "ZATAZ",
-      "score": 5
-    },
-    {
-      "titre": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-      "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-      "resume": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914,",
-      "date": "2026-11-23T14:41:56+05:30",
-      "source": "The Hacker News",
       "score": 2
     },
     {
@@ -297,38 +257,6 @@
       "date": "2026-11-21T00:36:39+00:00",
       "source": "Krebs on Security",
       "score": 6
-    },
-    {
-      "titre": "Germ Network infects Android, but in a good way",
-      "lien": "https://www.theregister.com/security/2026/11/20/germ-network-infects-android-but-in-a-good-way/5311186",
-      "resume": "Bluesky's preferred encrypted messaging app allows multiple identities without tying you to a phone number",
-      "date": "2026-11-20T01:06:35+01:00",
-      "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
-      "titre": "Chase, Visa, Mastercard confirm third-party cyberattacks that may have exposed customers' info",
-      "lien": "https://www.theregister.com/security/2026/11/19/chase-visa-mastercard-confirm-third-party-cyberattacks-that-may-have-exposed-customers-info/5311175",
-      "resume": "First service outages, then data breaches…what's next?!",
-      "date": "2026-11-19T22:12:33+01:00",
-      "source": "The Register (sécurité)",
-      "score": 3
-    },
-    {
-      "titre": "Nvidia adds possible hack to list of very bad things under investigation",
-      "lien": "https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153",
-      "resume": "Ransomware group sets a deadline for the chipmaker to pay up - or see its data leaked",
-      "date": "2026-11-19T19:52:53+01:00",
-      "source": "The Register (sécurité)",
-      "score": 5
-    },
-    {
-      "titre": "Cyberattack on service provider exposes payee data at 40 Irish credit unions",
-      "lien": "https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979",
-      "resume": "Minister calls notification delay 'not acceptable' after October attack on Irish banking player Wellington IT came to light in November",
-      "date": "2026-11-19T12:45:00+01:00",
-      "source": "The Register (sécurité)",
-      "score": 2
     },
     {
       "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
