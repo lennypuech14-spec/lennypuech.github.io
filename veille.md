@@ -1,11 +1,109 @@
-# Veille du 03/12/2026 : ransomwares et résilience
+# Veille du 04/12/2026 : ransomwares et résilience
+
+## Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+- Source : The Hacker News (04/12/2026)
+- Pertinence : 3
+- Lien : https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (K
+
+## DoorDash discloses data breach caused by AI-powered cyberattack
+- Source : BleepingComputer (03/12/2026)
+- Pertinence : 3
+- Lien : https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]
+
+## Upgrading encryption is Y2K without a deadline – but even more painful
+- Source : The Register (sécurité) (03/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456
+
+No organization can live like this, making AI regulation imperative
+
+## American Bar Association battles AI-powered cyberattack
+- Source : BleepingComputer (03/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/
+
+The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]
+
+## Nvidia ransomed again, crew claims execs didn’t care
+- Source : The Register (sécurité) (03/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
+
+Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped
+
+## Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules
+- Source : BleepingComputer (03/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/
+
+A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]
+
+## Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
+- Source : The Hacker News (03/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+
+A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no 
+
+## Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt
+- Source : SecurityWeek (03/12/2026)
+- Pertinence : 7
+- Lien : https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
+
+The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .
+
+## UK tells public services to stop paying the ransomware racket
+- Source : The Register (sécurité) (03/12/2026)
+- Pertinence : 5
+- Lien : https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266
+
+Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses
+
+## Foxconn confirms cyberattack as extortion crew demands $15M
+- Source : The Register (sécurité) (03/12/2026)
+- Pertinence : 4
+- Lien : https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238
+
+Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data
+
+## Accenture Responds to INC Ransomware Group’s Data Theft Claims
+- Source : SecurityWeek (03/12/2026)
+- Pertinence : 5
+- Lien : https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/
+
+Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .
+
+## UK announces ransomware payment ban for public sector orgs
+- Source : BleepingComputer (03/12/2026)
+- Pertinence : 5
+- Lien : https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/
+
+The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]
+
+## Port of Rotterdam Authority discloses data breach after cyberattack
+- Source : BleepingComputer (03/12/2026)
+- Pertinence : 3
+- Lien : https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/
+
+The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]
+
+## Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
+- Source : The Hacker News (03/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
+
+JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum
 
 ## Cyberattaque à la BRED : une fuite de données confirmée
 - Source : ZATAZ (03/12/2026)
 - Pertinence : 3
 - Lien : https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/
 
-La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. BRED Banque Populaire a confirmé le 2 décembre 2026 avoir subi une cyberattaque la 
+La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la 
 
 ## BDL, la vitrine d’extorsion de Silent Ransom Group
 - Source : ZATAZ (02/12/2026)
@@ -14,47 +112,12 @@ La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations 
 
 Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.
 
-## Foxconn confirms security breach after hackers demand $15 million
-- Source : BleepingComputer (02/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/
-
-Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]
-
-## pCloud confirms hackers accessed encrypted password vaults
-- Source : BleepingComputer (02/12/2026)
-- Pertinence : 4
-- Lien : https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/
-
-pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]
-
 ## New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
 - Source : The Hacker News (02/12/2026)
 - Pertinence : 2
 - Lien : https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
 
 The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been 
-
-## Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat
-- Source : SecurityWeek (02/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/
-
-Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .
-
-## Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)
-- Source : CERT-FR (alertes) (02/12/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/
-
-Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'éq
-
-## UK probes suspected AI-powered cyberattack on pensions department
-- Source : BleepingComputer (01/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/
-
-The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]
 
 ## Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
 - Source : The Hacker News (01/12/2026)
@@ -119,13 +182,6 @@ Peninsula Energy says plant and wellfield control systems were affected, with no
 
 Never put the backup server in the same Windows domain as production
 
-## Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation
-- Source : The Hacker News (26/11/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
-
-Drupal has warned of a new "highly critical" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. 
-
 ## Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)
 - Source : CERT-FR (avis) (26/11/2026)
 - Pertinence : 3
@@ -133,47 +189,12 @@ Drupal has warned of a new "highly critical" security flaw impacting Drupal core
 
 De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.
 
-## Vulnérabilité dans Drupal (26 novembre 2026)
-- Source : CERT-FR (avis) (26/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/
-
-Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.
-
-## Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation
-- Source : The Hacker News (25/11/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-1321
-
-## Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)
-- Source : CERT-FR (avis) (25/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/
-
-Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.
-
-## Multiples vulnérabilités dans les produits VMware (25 novembre 2026)
-- Source : CERT-FR (avis) (25/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/
-
-De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.
-
 ## European Commission confirms personal data stolen in AI-assisted cyberattack
 - Source : The Register (sécurité) (24/11/2026)
 - Pertinence : 2
 - Lien : https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834
 
 EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly
-
-## Norway links energy firm cyberattacks to critical Azure API Management flaw
-- Source : The Register (sécurité) (23/11/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598
-
-Microsoft says mitigation is in place, but admins must investigate possible compromise and rotate secrets
 
 ## CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 - Source : Krebs on Security (21/11/2026)

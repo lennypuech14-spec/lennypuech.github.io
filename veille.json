@@ -1,11 +1,123 @@
 {
-  "maj": "2026-12-03T05:47:20.407700+00:00",
+  "maj": "2026-12-04T06:29:25.965444+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
     {
+      "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (K",
+      "date": "2026-12-04T09:49:14+05:30",
+      "source": "The Hacker News",
+      "score": 3
+    },
+    {
+      "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "resume": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "date": "2026-12-03T20:08:48-05:00",
+      "source": "BleepingComputer",
+      "score": 3
+    },
+    {
+      "titre": "Upgrading encryption is Y2K without a deadline – but even more painful",
+      "lien": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+      "resume": "No organization can live like this, making AI regulation imperative",
+      "date": "2026-12-03T23:51:23+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
+    {
+      "titre": "American Bar Association battles AI-powered cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "resume": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+      "date": "2026-12-03T16:39:06-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Nvidia ransomed again, crew claims execs didn’t care",
+      "lien": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "resume": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
+      "date": "2026-12-03T21:07:51+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
+    {
+      "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "resume": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+      "date": "2026-12-03T14:21:39-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "resume": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no ",
+      "date": "2026-12-03T23:53:43+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "lien": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "resume": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+      "date": "2026-12-03T16:51:28+00:00",
+      "source": "SecurityWeek",
+      "score": 7
+    },
+    {
+      "titre": "UK tells public services to stop paying the ransomware racket",
+      "lien": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+      "resume": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+      "date": "2026-12-03T15:44:00+01:00",
+      "source": "The Register (sécurité)",
+      "score": 5
+    },
+    {
+      "titre": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "lien": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+      "resume": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+      "date": "2026-12-03T15:01:00+01:00",
+      "source": "The Register (sécurité)",
+      "score": 4
+    },
+    {
+      "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "resume": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+      "date": "2026-12-03T12:01:49+00:00",
+      "source": "SecurityWeek",
+      "score": 5
+    },
+    {
+      "titre": "UK announces ransomware payment ban for public sector orgs",
+      "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "resume": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "date": "2026-12-03T06:33:14-05:00",
+      "source": "BleepingComputer",
+      "score": 5
+    },
+    {
+      "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "date": "2026-12-03T04:08:34-05:00",
+      "source": "BleepingComputer",
+      "score": 3
+    },
+    {
+      "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "resume": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum",
+      "date": "2026-12-03T12:14:42+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
       "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
       "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-      "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. BRED Banque Populaire a confirmé le 2 décembre 2026 avoir subi une cyberattaque la ",
+      "resume": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la ",
       "date": "2026-12-03T05:32:25+00:00",
       "source": "ZATAZ",
       "score": 3
@@ -19,51 +131,11 @@
       "score": 4
     },
     {
-      "titre": "Foxconn confirms security breach after hackers demand $15 million",
-      "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-      "resume": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-      "date": "2026-12-02T14:28:48-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "pCloud confirms hackers accessed encrypted password vaults",
-      "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "resume": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-      "date": "2026-12-02T11:06:23-05:00",
-      "source": "BleepingComputer",
-      "score": 4
-    },
-    {
       "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
       "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
       "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been ",
       "date": "2026-12-02T19:00:23+05:30",
       "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-      "lien": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-      "resume": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
-      "date": "2026-12-02T11:33:56+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-      "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'éq",
-      "date": "2026-12-02T00:00:00+00:00",
-      "source": "CERT-FR (alertes)",
-      "score": 2
-    },
-    {
-      "titre": "UK probes suspected AI-powered cyberattack on pensions department",
-      "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "resume": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "date": "2026-12-01T14:59:41-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {
@@ -139,14 +211,6 @@
       "score": 3
     },
     {
-      "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "resume": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. ",
-      "date": "2026-11-26T12:32:34+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
       "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
@@ -155,50 +219,10 @@
       "score": 3
     },
     {
-      "titre": "Vulnérabilité dans Drupal (26 novembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-      "resume": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-      "date": "2026-11-26T00:00:00+00:00",
-      "source": "CERT-FR (avis)",
-      "score": 2
-    },
-    {
-      "titre": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "lien": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-1321",
-      "date": "2026-11-25T16:53:26+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-      "resume": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
-      "date": "2026-11-25T00:00:00+00:00",
-      "source": "CERT-FR (avis)",
-      "score": 2
-    },
-    {
-      "titre": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "date": "2026-11-25T00:00:00+00:00",
-      "source": "CERT-FR (avis)",
-      "score": 2
-    },
-    {
       "titre": "European Commission confirms personal data stolen in AI-assisted cyberattack",
       "lien": "https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
       "resume": "EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly",
       "date": "2026-11-24T12:32:41+01:00",
-      "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
-      "titre": "Norway links energy firm cyberattacks to critical Azure API Management flaw",
-      "lien": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598",
-      "resume": "Microsoft says mitigation is in place, but admins must investigate possible compromise and rotate secrets",
-      "date": "2026-11-23T13:29:00+01:00",
       "source": "The Register (sécurité)",
       "score": 2
     },
