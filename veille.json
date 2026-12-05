@@ -1,7 +1,127 @@
 {
-  "maj": "2026-12-04T06:29:25.965444+00:00",
+  "maj": "2026-12-05T14:50:03.608112+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -",
+      "date": "2026-12-05T16:34:59+05:30",
+      "source": "The Hacker News",
+      "score": 4
+    },
+    {
+      "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "resume": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "date": "2026-12-04T14:18:19-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Cyber actualités ZATAZ de la semaine",
+      "lien": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
+      "resume": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
+      "date": "2026-12-04T15:55:37+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "Chiffrement post-quantique : pourquoi accélérer ?",
+      "lien": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/",
+      "resume": "Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2 décembre 2026, la NSA a demandé aux responsables des systèmes de sécurité nationale améri",
+      "date": "2026-12-04T15:28:48+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "lien": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "resume": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared",
+      "date": "2026-12-04T15:13:53+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "resume": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execut",
+      "date": "2026-12-04T10:00:10-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "lien": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "resume": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+      "date": "2026-12-04T13:18:36+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "L’UE sanctionne NoName057(16) et la Social Design Agency",
+      "lien": "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/",
+      "resume": "L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.",
+      "date": "2026-12-04T11:50:03+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "lien": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "resume": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "date": "2026-12-04T10:51:24+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Hackers now exploiting critical Veeam flaws patched in August",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "date": "2026-12-04T05:50:25-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "UK Advances Targeted Ransomware Payment Ban",
+      "lien": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "resume": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+      "date": "2026-12-04T10:42:06+00:00",
+      "source": "SecurityWeek",
+      "score": 5
+    },
+    {
+      "titre": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "lien": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "resume": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+      "date": "2026-12-04T08:02:45+00:00",
+      "source": "SecurityWeek",
+      "score": 4
+    },
+    {
+      "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "resume": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "date": "2026-12-04T02:37:14-05:00",
+      "source": "BleepingComputer",
+      "score": 4
+    },
+    {
+      "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "resume": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action ",
+      "date": "2026-12-04T12:38:57+05:30",
+      "source": "The Hacker News",
+      "score": 5
+    },
+    {
+      "titre": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+      "lien": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+      "resume": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
+      "date": "2026-12-04T08:03:00+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
     {
       "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
       "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
@@ -17,6 +137,14 @@
       "date": "2026-12-03T20:08:48-05:00",
       "source": "BleepingComputer",
       "score": 3
+    },
+    {
+      "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+      "resume": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
+      "date": "2026-12-04T00:00:00+00:00",
+      "source": "CERT-FR (avis)",
+      "score": 2
     },
     {
       "titre": "Upgrading encryption is Y2K without a deadline – but even more painful",
@@ -40,14 +168,6 @@
       "resume": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
       "date": "2026-12-03T21:07:51+01:00",
       "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
-      "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "resume": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "date": "2026-12-03T14:21:39-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {
@@ -81,30 +201,6 @@
       "date": "2026-12-03T15:01:00+01:00",
       "source": "The Register (sécurité)",
       "score": 4
-    },
-    {
-      "titre": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "lien": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "resume": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
-      "date": "2026-12-03T12:01:49+00:00",
-      "source": "SecurityWeek",
-      "score": 5
-    },
-    {
-      "titre": "UK announces ransomware payment ban for public sector orgs",
-      "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "resume": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "date": "2026-12-03T06:33:14-05:00",
-      "source": "BleepingComputer",
-      "score": 5
-    },
-    {
-      "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "date": "2026-12-03T04:08:34-05:00",
-      "source": "BleepingComputer",
-      "score": 3
     },
     {
       "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
@@ -163,35 +259,11 @@
       "score": 2
     },
     {
-      "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "resume": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carrie",
-      "date": "2026-11-30T11:16:07+05:30",
-      "source": "The Hacker News",
-      "score": 4
-    },
-    {
       "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
       "resume": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "date": "2026-11-30T00:00:00+00:00",
       "source": "CERT-FR (avis)",
-      "score": 2
-    },
-    {
-      "titre": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "lien": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "resume": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two o",
-      "date": "2026-11-27T11:34:20+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "lien": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "resume": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL a",
-      "date": "2026-11-27T11:18:20+05:30",
-      "source": "The Hacker News",
       "score": 2
     },
     {
@@ -209,22 +281,6 @@
       "date": "2026-11-26T14:22:00+01:00",
       "source": "The Register (sécurité)",
       "score": 3
-    },
-    {
-      "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-      "resume": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
-      "date": "2026-11-26T00:00:00+00:00",
-      "source": "CERT-FR (avis)",
-      "score": 3
-    },
-    {
-      "titre": "European Commission confirms personal data stolen in AI-assisted cyberattack",
-      "lien": "https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
-      "resume": "EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly",
-      "date": "2026-11-24T12:32:41+01:00",
-      "source": "The Register (sécurité)",
-      "score": 2
     },
     {
       "titre": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -257,14 +313,6 @@
       "date": "2026-11-11T18:06:01+00:00",
       "source": "Krebs on Security",
       "score": 7
-    },
-    {
-      "titre": "[MàJ] Vulnérabilité dans OpenSSH (05 novembre 2026)",
-      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/",
-      "resume": "[Mise à jour du 6 novembre 2026] Cette vulnérabilité porte l'identifiant CVE-2026-123158. Alpine a publié un bulletin de sécurité (cf. section Documentation) concernant cette vulnérabilité. Le CERT-FR précise que toute installation de correctif ou modification de la configuration",
-      "date": "2026-11-05T00:00:00+00:00",
-      "source": "CERT-FR (alertes)",
-      "score": 2
     }
   ]
 }
