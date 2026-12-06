@@ -1,4 +1,4 @@
-# Veille du 05/12/2026 : ransomwares et résilience
+# Veille du 06/12/2026 : ransomwares et résilience
 
 ## Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
 - Source : The Hacker News (05/12/2026)
@@ -132,13 +132,6 @@ Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un 
 - Lien : https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456
 
 No organization can live like this, making AI regulation imperative
-
-## American Bar Association battles AI-powered cyberattack
-- Source : BleepingComputer (03/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/
-
-The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]
 
 ## Nvidia ransomed again, crew claims execs didn’t care
 - Source : The Register (sécurité) (03/12/2026)

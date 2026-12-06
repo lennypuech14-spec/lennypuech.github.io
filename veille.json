@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-05T14:50:03.608112+00:00",
+  "maj": "2026-12-06T14:48:21.795982+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
     {
@@ -152,14 +152,6 @@
       "resume": "No organization can live like this, making AI regulation imperative",
       "date": "2026-12-03T23:51:23+01:00",
       "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
-      "titre": "American Bar Association battles AI-powered cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "resume": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "date": "2026-12-03T16:39:06-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {
