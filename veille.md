@@ -1,4 +1,81 @@
-# Veille du 07/12/2026 : ransomwares et résilience
+# Veille du 08/12/2026 : ransomwares et résilience
+
+## Nestlé investigates cyberattack claimed by two hacking groups
+- Source : BleepingComputer (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/
+
+Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]
+
+## Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity
+- Source : SecurityWeek (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
+
+As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural
+
+## HashiCorp Restricts Software Releases Following Cyberattack
+- Source : SecurityWeek (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/
+
+Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .
+
+## South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack
+- Source : SecurityWeek (08/12/2026)
+- Pertinence : 3
+- Lien : https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/
+
+Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .
+
+## South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack
+- Source : SecurityWeek (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/
+
+LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first
+
+## Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft
+- Source : SecurityWeek (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/
+
+Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .
+
+## LG Energy Solution relance ses usines après une attaque
+- Source : ZATAZ (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/
+
+Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.
+
+## WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
+- Source : The Hacker News (08/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html
+
+Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp said in a blog post. "Scam Alert w
+
+## Fortra revokes all Cobalt Strike license keys after cyberattack
+- Source : BleepingComputer (08/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/
+
+Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an "AI-driven cybersecurity event." [...]
+
+## CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
+- Source : The Hacker News (08/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS
+
+## LG Energy Solution cyberattack disrupts global production
+- Source : BleepingComputer (07/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
+
+LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]
 
 ## LG battery biz pulls plug on factories worldwide after cyberattack
 - Source : The Register (sécurité) (07/12/2026)
@@ -21,40 +98,12 @@ CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrig
 
 TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maxi
 
-## US Power Giant NRG Reveals Customer Data Theft
-- Source : SecurityWeek (07/12/2026)
-- Pertinence : 7
-- Lien : https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/
-
-The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .
-
-## Mixpanel Resets Credentials in Response to Cyberattack
-- Source : SecurityWeek (07/12/2026)
-- Pertinence : 3
-- Lien : https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/
-
-Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .
-
 ## Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?
 - Source : The Register (sécurité) (07/12/2026)
 - Pertinence : 2
 - Lien : https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769
 
 But, hey, it's never too early to start moving to better encryption
-
-## CISA Adds Exploited Azure API Management Vulnerability to KEV
-- Source : SecurityWeek (07/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
-
-Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .
-
-## CISA warns of actively exploited Microsoft Azure vulnerability
-- Source : BleepingComputer (07/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
-
-The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
 
 ## New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
 - Source : The Hacker News (07/12/2026)
@@ -77,47 +126,12 @@ Apache has disclosed details of a critical unpatched flaw in Submarine, an end-t
 
 Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement
 
-## Liberty Mutual investigates data breach after hackers email customers
-- Source : BleepingComputer (06/12/2026)
-- Pertinence : 3
-- Lien : https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
-
-Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
-
-## Principal Financial Group hit by cyberattack, takes systems offline
-- Source : BleepingComputer (06/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/
-
-Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]
-
-## FBI urges automated defenses against AI-powered cyberattacks
-- Source : BleepingComputer (06/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
-
-The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]
-
 ## Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
 - Source : The Hacker News (05/12/2026)
 - Pertinence : 4
 - Lien : https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
 
 The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
-
-## Cyber actualités ZATAZ de la semaine
-- Source : ZATAZ (04/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/
-
-Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.
-
-## In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities
-- Source : SecurityWeek (04/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/
-
-Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared
 
 ## U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs
 - Source : The Hacker News (04/12/2026)
@@ -196,33 +210,12 @@ JetBrains on Wednesday disclosed a critical security flaw impacting on-premises 
 
 The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been 
 
-## Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
-- Source : The Hacker News (01/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
-
-Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which
-
 ## Phew! AI hasn’t broken encryption and thrown the world into chaos
 - Source : The Register (sécurité) (01/12/2026)
 - Pertinence : 2
 - Lien : https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561
 
 After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards
-
-## Wyoming uranium operation shuts down after cyberattack
-- Source : The Register (sécurité) (26/11/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323
-
-Peninsula Energy says plant and wellfield control systems were affected, with no restart date yet
-
-## Company was religious about backups but sinned by leaving them exposed
-- Source : The Register (sécurité) (26/11/2026)
-- Pertinence : 3
-- Lien : https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234
-
-Never put the backup server in the same Windows domain as production
 
 ## CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 - Source : Krebs on Security (21/11/2026)
