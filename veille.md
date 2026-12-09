@@ -1,46 +1,74 @@
-# Veille du 08/12/2026 : ransomwares et résilience
+# Veille du 09/12/2026 : ransomwares et résilience
 
-## Nestlé investigates cyberattack claimed by two hacking groups
+## Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+- Source : BleepingComputer (09/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+
+A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
+
+## Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure
+- Source : SecurityWeek (09/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+
+Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .
+
+## Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
+- Source : The Hacker News (09/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+
+A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu
+
+## Emperador ransomware uses new SystemKiller tool to disable security
+- Source : BleepingComputer (09/12/2026)
+- Pertinence : 7
+- Lien : https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/
+
+A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
+
+## Cyberattacks Hit Several Munich Re Group Companies
+- Source : SecurityWeek (09/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/
+
+The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .
+
+## NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+- Source : BleepingComputer (09/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
+
+A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access an
+
+## Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request
+- Source : The Hacker News (09/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
+
+A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748
+
+## Vulnérabilité dans Microsoft .NET (09 décembre 2026)
+- Source : CERT-FR (alertes) (09/12/2026)
+- Pertinence : 2
+- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/
+
+Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin B
+
+## AGCO cyberattack disrupts manufacturing, delays customer orders
 - Source : BleepingComputer (08/12/2026)
 - Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/
+- Lien : https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/
 
-Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]
+AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]
 
-## Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity
-- Source : SecurityWeek (08/12/2026)
+## Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+- Source : The Hacker News (08/12/2026)
 - Pertinence : 2
-- Lien : https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
+- Lien : https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
 
-As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural
-
-## HashiCorp Restricts Software Releases Following Cyberattack
-- Source : SecurityWeek (08/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/
-
-Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .
-
-## South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack
-- Source : SecurityWeek (08/12/2026)
-- Pertinence : 3
-- Lien : https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/
-
-Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .
-
-## South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack
-- Source : SecurityWeek (08/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/
-
-LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first
-
-## Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft
-- Source : SecurityWeek (08/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/
-
-Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .
+Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven "cybersecurity event." Although an investigation into the incident is ongoing, the company said it believes customer information or C
 
 ## LG Energy Solution relance ses usines après une attaque
 - Source : ZATAZ (08/12/2026)
@@ -56,26 +84,12 @@ Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries e
 
 Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp said in a blog post. "Scam Alert w
 
-## Fortra revokes all Cobalt Strike license keys after cyberattack
-- Source : BleepingComputer (08/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/
-
-Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an "AI-driven cybersecurity event." [...]
-
 ## CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
 - Source : The Hacker News (08/12/2026)
 - Pertinence : 2
 - Lien : https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
 
 The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS
-
-## LG Energy Solution cyberattack disrupts global production
-- Source : BleepingComputer (07/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
-
-LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]
 
 ## LG battery biz pulls plug on factories worldwide after cyberattack
 - Source : The Register (sécurité) (07/12/2026)
@@ -196,20 +210,6 @@ Critical infrastructure operators also face ban, alongside mandatory attack repo
 
 Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data
 
-## Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
-- Source : The Hacker News (03/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
-
-JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum
-
-## New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
-- Source : The Hacker News (02/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
-
-The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been 
-
 ## Phew! AI hasn’t broken encryption and thrown the world into chaos
 - Source : The Register (sécurité) (01/12/2026)
 - Pertinence : 2
@@ -224,19 +224,19 @@ After feverish speculation, Anthropic reveals slower, more expensive way to atta
 
 The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p
 
-## Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)
-- Source : CERT-FR (alertes) (18/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/
-
-Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en 
-
 ## Vulnérabilité dans Oracle Java SE (18 novembre 2026)
 - Source : CERT-FR (alertes) (18/11/2026)
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/
 
 Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de
+
+## Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)
+- Source : CERT-FR (alertes) (18/11/2026)
+- Pertinence : 2
+- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/
+
+Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en 
 
 ## Who Runs the Ransomware Group Qilin?
 - Source : Krebs on Security (11/11/2026)
