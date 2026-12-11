@@ -1,4 +1,95 @@
-# Veille du 10/12/2026 : ransomwares et résilience
+# Veille du 11/12/2026 : ransomwares et résilience
+
+## Czech government shuts down IT systems to contain cyberattack
+- Source : BleepingComputer (11/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+
+The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]
+
+## Police seize Chaos ransomware sites, confirm link to BlackSuit
+- Source : BleepingComputer (11/12/2026)
+- Pertinence : 5
+- Lien : https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
+
+In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]
+
+## Cyberattaques assistées par l’IA : la piste Artex
+- Source : ZATAZ (11/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/
+
+De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .
+
+## Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?
+- Source : SecurityWeek (11/12/2026)
+- Pertinence : 4
+- Lien : https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
+
+Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on Security
+
+## IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption
+- Source : SecurityWeek (11/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
+
+Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared 
+
+## Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+- Source : The Hacker News (11/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+
+Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit
+
+## GitHub Confirms Customer Data Stolen in May Cyberattack
+- Source : SecurityWeek (11/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
+
+A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .
+
+## Authorities Dismantle Chaos Ransomware Infrastructure
+- Source : SecurityWeek (11/12/2026)
+- Pertinence : 5
+- Lien : https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
+
+Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .
+
+## Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability
+- Source : SecurityWeek (11/12/2026)
+- Pertinence : 3
+- Lien : https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/
+
+CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .
+
+## Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
+- Source : The Hacker News (11/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
+
+Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper res
+
+## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
+- Source : CERT-FR (avis) (11/12/2026)
+- Pertinence : 2
+- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/
+
+Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.
+
+## Exposed ransomware server reveals 238 compromised FortiGate firewalls
+- Source : BleepingComputer (10/12/2026)
+- Pertinence : 6
+- Lien : https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
+
+An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]
+
+## New Palo Alto Networks PAN-OS flaw actively targeted in attacks
+- Source : BleepingComputer (10/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/
+
+Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]
 
 ## Microsoft releases emergency patch for new IIS zero-day exploited in attacks
 - Source : BleepingComputer (10/12/2026)
@@ -6,13 +97,6 @@
 - Lien : https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
 
 Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]
-
-## ShinyHunters FBI breach exposed sensitive data of at least 100,000 people
-- Source : BleepingComputer (10/12/2026)
-- Pertinence : 4
-- Lien : https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/
-
-The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]
 
 ## Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
 - Source : The Hacker News (11/12/2026)
@@ -28,47 +112,12 @@ A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has c
 
 Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. "An improper va
 
-## Fortinet warns of critical FortiManager flaw exploited in attacks
-- Source : BleepingComputer (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/
-
-Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]
-
-## Nestlé confirms cyberattack impacting customer, partner data
-- Source : BleepingComputer (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/
-
-Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]
-
 ## Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
 - Source : The Hacker News (10/12/2026)
 - Pertinence : 2
 - Lien : https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
 
 A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber r
-
-## AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says
-- Source : SecurityWeek (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
-
-The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on 
-
-## Fortinet Warns of Exploited FortiManager Vulnerability
-- Source : SecurityWeek (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/
-
-Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .
-
-## Cisco Warns of Another Exploited Secure Email Gateway Vulnerability
-- Source : SecurityWeek (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/
-
-The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .
 
 ## F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
 - Source : The Hacker News (10/12/2026)
@@ -105,20 +154,6 @@ The Gentlemen came calling and the AI chipmaker didn't answer
 
 Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-p
 
-## Bare metal host Latitude.sh breach led to customer server hacks
-- Source : BleepingComputer (09/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/
-
-Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]
-
-## Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
-- Source : BleepingComputer (09/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
-
-A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
-
 ## Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
 - Source : The Hacker News (09/12/2026)
 - Pertinence : 2
@@ -140,12 +175,12 @@ A critical vulnerability in classic ASP.NET, the web framework that runs on the 
 
 Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer un contournement de l'authentification de l'interface de gestion et une exécution
 
-## [MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)
+## [MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)
 - Source : CERT-FR (alertes) (09/12/2026)
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/
 
-[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non a
+[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourn
 
 ## Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
 - Source : The Hacker News (08/12/2026)
@@ -159,7 +194,7 @@ Fortra has taken the step of revoking all current Cobalt Strike license keys fol
 - Pertinence : 2
 - Lien : https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/
 
-Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.
+Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur ZATAZ.COM .
 
 ## WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
 - Source : The Hacker News (08/12/2026)
@@ -182,13 +217,6 @@ The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added
 
 Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion
 
-## Linux corrige une faille de pare-feu vieille de 20 ans
-- Source : ZATAZ (07/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/
-
-CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.
-
 ## TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
 - Source : The Hacker News (07/12/2026)
 - Pertinence : 2
@@ -210,26 +238,12 @@ But, hey, it's never too early to start moving to better encryption
 
 Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened an
 
-## Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
-- Source : The Hacker News (07/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
-
-Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas
-
 ## Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)
 - Source : CERT-FR (alertes) (07/12/2026)
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/
 
 Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement
-
-## Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks
-- Source : The Hacker News (05/12/2026)
-- Pertinence : 4
-- Lien : https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
-
-The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
 
 ## Woolworths suspends loyalty program as 14 million members’ PII compromised
 - Source : The Register (sécurité) (04/12/2026)
@@ -286,11 +300,4 @@ Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnér
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/
 
 Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de
-
-## Who Runs the Ransomware Group Qilin?
-- Source : Krebs on Security (11/11/2026)
-- Pertinence : 7
-- Lien : https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/
-
-The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a fe
 

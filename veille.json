@@ -1,7 +1,111 @@
 {
-  "maj": "2026-12-10T21:32:26.588142+00:00",
+  "maj": "2026-12-11T22:34:29.283940+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Czech government shuts down IT systems to contain cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "resume": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+      "date": "2026-12-11T13:20:25-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "resume": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+      "date": "2026-12-11T12:09:20-05:00",
+      "source": "BleepingComputer",
+      "score": 5
+    },
+    {
+      "titre": "Cyberattaques assistées par l’IA : la piste Artex",
+      "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+      "resume": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
+      "date": "2026-12-11T15:18:45+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "lien": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "resume": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on Security",
+      "date": "2026-12-11T14:15:00+00:00",
+      "source": "SecurityWeek",
+      "score": 4
+    },
+    {
+      "titre": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "lien": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "resume": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared ",
+      "date": "2026-12-11T14:00:00+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "resume": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit",
+      "date": "2026-12-11T19:07:18+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "lien": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "resume": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+      "date": "2026-12-11T13:32:50+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "lien": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "resume": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+      "date": "2026-12-11T12:15:28+00:00",
+      "source": "SecurityWeek",
+      "score": 5
+    },
+    {
+      "titre": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "lien": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "resume": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+      "date": "2026-12-11T10:42:05+00:00",
+      "source": "SecurityWeek",
+      "score": 3
+    },
+    {
+      "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper res",
+      "date": "2026-12-11T10:33:54+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+      "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+      "date": "2026-12-11T00:00:00+00:00",
+      "source": "CERT-FR (avis)",
+      "score": 2
+    },
+    {
+      "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "date": "2026-12-10T18:15:51-05:00",
+      "source": "BleepingComputer",
+      "score": 6
+    },
+    {
+      "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "resume": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "date": "2026-12-10T17:37:40-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
     {
       "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
@@ -9,14 +113,6 @@
       "date": "2026-12-10T15:18:19-05:00",
       "source": "BleepingComputer",
       "score": 2
-    },
-    {
-      "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "resume": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-      "date": "2026-12-10T14:39:59-05:00",
-      "source": "BleepingComputer",
-      "score": 4
     },
     {
       "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
@@ -35,51 +131,11 @@
       "score": 3
     },
     {
-      "titre": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "resume": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "date": "2026-12-10T12:14:11-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "Nestlé confirms cyberattack impacting customer, partner data",
-      "lien": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "resume": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "date": "2026-12-10T09:04:41-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
       "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
       "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
       "resume": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber r",
       "date": "2026-12-10T19:30:57+05:30",
       "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "lien": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-      "resume": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on ",
-      "date": "2026-12-10T12:29:25+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Fortinet Warns of Exploited FortiManager Vulnerability",
-      "lien": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-      "resume": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-      "date": "2026-12-10T11:32:54+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-      "lien": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-      "resume": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-      "date": "2026-12-10T07:40:54+00:00",
-      "source": "SecurityWeek",
       "score": 2
     },
     {
@@ -123,22 +179,6 @@
       "score": 2
     },
     {
-      "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "resume": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "date": "2026-12-09T15:57:15-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "resume": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "date": "2026-12-09T10:52:58-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
       "titre": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
       "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
       "resume": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu",
@@ -163,9 +203,9 @@
       "score": 2
     },
     {
-      "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-      "resume": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non a",
+      "resume": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourn",
       "date": "2026-12-09T00:00:00+00:00",
       "source": "CERT-FR (alertes)",
       "score": 2
@@ -181,7 +221,7 @@
     {
       "titre": "LG Energy Solution relance ses usines après une attaque",
       "lien": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-      "resume": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
+      "resume": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur ZATAZ.COM .",
       "date": "2026-12-08T08:37:35+00:00",
       "source": "ZATAZ",
       "score": 2
@@ -211,14 +251,6 @@
       "score": 3
     },
     {
-      "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
-      "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
-      "resume": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
-      "date": "2026-12-07T12:58:24+00:00",
-      "source": "ZATAZ",
-      "score": 2
-    },
-    {
       "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
       "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
       "resume": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maxi",
@@ -243,28 +275,12 @@
       "score": 3
     },
     {
-      "titre": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "lien": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "resume": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas",
-      "date": "2026-12-07T11:12:14+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
       "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement",
       "date": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR (alertes)",
       "score": 2
-    },
-    {
-      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -",
-      "date": "2026-12-05T16:34:59+05:30",
-      "source": "The Hacker News",
-      "score": 4
     },
     {
       "titre": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
@@ -329,14 +345,6 @@
       "date": "2026-11-18T00:00:00+00:00",
       "source": "CERT-FR (alertes)",
       "score": 2
-    },
-    {
-      "titre": "Who Runs the Ransomware Group Qilin?",
-      "lien": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "resume": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a fe",
-      "date": "2026-11-11T18:06:01+00:00",
-      "source": "Krebs on Security",
-      "score": 7
     }
   ]
 }
