@@ -1,4 +1,11 @@
-# Veille du 11/12/2026 : ransomwares et résilience
+# Veille du 12/12/2026 : ransomwares et résilience
+
+## AI-powered cyberattacks can be disrupted by Tetris, Breakout
+- Source : BleepingComputer (12/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+
+AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
 
 ## Czech government shuts down IT systems to contain cyberattack
 - Source : BleepingComputer (11/12/2026)
@@ -83,20 +90,6 @@ Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à u
 - Lien : https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
 
 An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]
-
-## New Palo Alto Networks PAN-OS flaw actively targeted in attacks
-- Source : BleepingComputer (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/
-
-Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]
-
-## Microsoft releases emergency patch for new IIS zero-day exploited in attacks
-- Source : BleepingComputer (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
-
-Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]
 
 ## Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
 - Source : The Hacker News (11/12/2026)
@@ -217,26 +210,12 @@ The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added
 
 Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion
 
-## TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
-- Source : The Hacker News (07/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
-
-TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maxi
-
 ## Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?
 - Source : The Register (sécurité) (07/12/2026)
 - Pertinence : 2
 - Lien : https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769
 
 But, hey, it's never too early to start moving to better encryption
-
-## New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
-- Source : The Hacker News (07/12/2026)
-- Pertinence : 3
-- Lien : https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
-
-Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened an
 
 ## Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)
 - Source : CERT-FR (alertes) (07/12/2026)
