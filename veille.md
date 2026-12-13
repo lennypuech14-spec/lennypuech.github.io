@@ -1,4 +1,11 @@
-# Veille du 12/12/2026 : ransomwares et résilience
+# Veille du 13/12/2026 : ransomwares et résilience
+
+## Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions
+- Source : ZATAZ (13/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/
+
+Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .
 
 ## AI-powered cyberattacks can be disrupted by Tetris, Breakout
 - Source : BleepingComputer (12/12/2026)
@@ -83,13 +90,6 @@ Microsoft has released an out-of-band security update for a critical vulnerabili
 - Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/
 
 Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.
-
-## Exposed ransomware server reveals 238 compromised FortiGate firewalls
-- Source : BleepingComputer (10/12/2026)
-- Pertinence : 6
-- Lien : https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
-
-An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]
 
 ## Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
 - Source : The Hacker News (11/12/2026)

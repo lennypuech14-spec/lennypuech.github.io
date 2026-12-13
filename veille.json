@@ -1,7 +1,15 @@
 {
-  "maj": "2026-12-12T21:11:08.895565+00:00",
+  "maj": "2026-12-13T20:31:29.966960+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+      "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
+      "date": "2026-12-13T07:32:24+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
     {
       "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
       "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -97,14 +105,6 @@
       "date": "2026-12-11T00:00:00+00:00",
       "source": "CERT-FR (avis)",
       "score": 2
-    },
-    {
-      "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "date": "2026-12-10T18:15:51-05:00",
-      "source": "BleepingComputer",
-      "score": 6
     },
     {
       "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
