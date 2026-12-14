@@ -1,4 +1,116 @@
-# Veille du 13/12/2026 : ransomwares et résilience
+# Veille du 14/12/2026 : ransomwares et résilience
+
+## Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw
+- Source : The Register (sécurité) (14/12/2026)
+- Pertinence : 3
+- Lien : https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
+
+From break-in to webshell and SYSTEM-level execution in under 13 hours
+
+## Rançongiciel Akira, une opération vise ses hébergeurs
+- Source : ZATAZ (14/12/2026)
+- Pertinence : 5
+- Lien : https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/
+
+L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .
+
+## Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'
+- Source : The Register (sécurité) (14/12/2026)
+- Pertinence : 4
+- Lien : https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
+
+Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course
+
+## Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
+- Source : The Hacker News (14/12/2026)
+- Pertinence : 7
+- Lien : https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+
+An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on D
+
+## Akira ransomware disrupted in global takedown of 300 servers, domains
+- Source : BleepingComputer (14/12/2026)
+- Pertinence : 7
+- Lien : https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/
+
+An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...
+
+## Backup is now a security control: Building the 2027 MSP stack
+- Source : BleepingComputer (14/12/2026)
+- Pertinence : 12
+- Lien : https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/
+
+Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [.
+
+## Microsoft's NemesIIS nightmare deepens as ransomware crews pile in
+- Source : The Register (sécurité) (14/12/2026)
+- Pertinence : 5
+- Lien : https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408
+
+Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
+
+## Suspected Kazu Ransomware Operator Arrested in Morocco
+- Source : SecurityWeek (14/12/2026)
+- Pertinence : 5
+- Lien : https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/
+
+Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .
+
+## Critical Vite Vulnerability Exploited Before CVE Publication
+- Source : SecurityWeek (14/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/
+
+Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .
+
+## Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks
+- Source : SecurityWeek (14/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/
+
+The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .
+
+## UK nuclear fusion agency pulls plug on Microsoft services after cyberattack
+- Source : The Register (sécurité) (14/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
+
+Britain's national fusion lab says incident is contained, but full extent of breach remains unclear
+
+## Remember Gumtree? Time to change that password
+- Source : The Register (sécurité) (14/12/2026)
+- Pertinence : 5
+- Lien : https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
+
+Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations
+
+## Des jeux vidéo pour ralentir les cyberattaques par agent IA
+- Source : ZATAZ (14/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/agent-ia-jeu-video/
+
+Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .
+
+## US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
+- Source : SecurityWeek (14/12/2026)
+- Pertinence : 5
+- Lien : https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/
+
+A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .
+
+## British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June
+- Source : SecurityWeek (14/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/
+
+The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .
+
+## Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks
+- Source : The Register (sécurité) (14/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
+
+PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more
 
 ## Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions
 - Source : ZATAZ (13/12/2026)
@@ -14,68 +126,12 @@ Bercy suspend ses services informatiques après une cyberattaque. Microsoft conf
 
 AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
 
-## Czech government shuts down IT systems to contain cyberattack
-- Source : BleepingComputer (11/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
-
-The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]
-
-## Police seize Chaos ransomware sites, confirm link to BlackSuit
-- Source : BleepingComputer (11/12/2026)
-- Pertinence : 5
-- Lien : https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
-
-In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]
-
-## Cyberattaques assistées par l’IA : la piste Artex
-- Source : ZATAZ (11/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/
-
-De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .
-
-## Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?
-- Source : SecurityWeek (11/12/2026)
-- Pertinence : 4
-- Lien : https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
-
-Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on Security
-
-## IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption
-- Source : SecurityWeek (11/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
-
-Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared 
-
 ## Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
 - Source : The Hacker News (11/12/2026)
 - Pertinence : 2
 - Lien : https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 
 Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit
-
-## GitHub Confirms Customer Data Stolen in May Cyberattack
-- Source : SecurityWeek (11/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
-
-A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .
-
-## Authorities Dismantle Chaos Ransomware Infrastructure
-- Source : SecurityWeek (11/12/2026)
-- Pertinence : 5
-- Lien : https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
-
-Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .
-
-## Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability
-- Source : SecurityWeek (11/12/2026)
-- Pertinence : 3
-- Lien : https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/
-
-CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .
 
 ## Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
 - Source : The Hacker News (11/12/2026)
@@ -173,35 +229,7 @@ Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vul
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/
 
-[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourn
-
-## Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
-- Source : The Hacker News (08/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
-
-Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven "cybersecurity event." Although an investigation into the incident is ongoing, the company said it believes customer information or C
-
-## LG Energy Solution relance ses usines après une attaque
-- Source : ZATAZ (08/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/
-
-Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur ZATAZ.COM .
-
-## WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved
-- Source : The Hacker News (08/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html
-
-Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp said in a blog post. "Scam Alert w
-
-## CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts
-- Source : The Hacker News (08/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS
+[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, 
 
 ## LG battery biz pulls plug on factories worldwide after cyberattack
 - Source : The Register (sécurité) (07/12/2026)
@@ -230,34 +258,6 @@ Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vu
 - Lien : https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540
 
 Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk
-
-## Upgrading encryption is Y2K without a deadline – but even more painful
-- Source : The Register (sécurité) (03/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456
-
-No organization can live like this, making AI regulation imperative
-
-## Nvidia ransomed again, crew claims execs didn’t care
-- Source : The Register (sécurité) (03/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
-
-Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped
-
-## UK tells public services to stop paying the ransomware racket
-- Source : The Register (sécurité) (03/12/2026)
-- Pertinence : 5
-- Lien : https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266
-
-Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses
-
-## Foxconn confirms cyberattack as extortion crew demands $15M
-- Source : The Register (sécurité) (03/12/2026)
-- Pertinence : 4
-- Lien : https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238
-
-Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data
 
 ## CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 - Source : Krebs on Security (21/11/2026)
