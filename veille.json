@@ -1,7 +1,95 @@
 {
-  "maj": "2026-12-16T01:41:13.839852+00:00",
+  "maj": "2026-12-16T16:25:30.075433+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "lien": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "resume": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+      "date": "2026-12-16T14:22:28+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "lien": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "resume": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+      "date": "2026-12-16T11:31:30+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "lien": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "resume": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool ver",
+      "date": "2026-12-16T16:54:34+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "lien": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "resume": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "date": "2026-12-16T11:18:31+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "lien": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "resume": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+      "date": "2026-12-16T11:08:31+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "resume": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication ",
+      "date": "2026-12-16T15:54:02+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "lien": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "resume": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+      "date": "2026-12-16T11:14:00+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
+    {
+      "titre": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "resume": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "date": "2026-12-16T04:34:00-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "lien": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "resume": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "date": "2026-12-16T09:30:43+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "resume": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "date": "2026-12-16T03:29:14-05:00",
+      "source": "BleepingComputer",
+      "score": 6
+    },
+    {
+      "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusio",
+      "date": "2026-12-16T03:00:29+00:00",
+      "source": "Krebs on Security",
+      "score": 3
+    },
     {
       "titre": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
       "lien": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
@@ -27,36 +115,12 @@
       "score": 2
     },
     {
-      "titre": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "lien": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-      "resume": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on Securit",
-      "date": "2026-12-15T13:24:51+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "lien": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-      "resume": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-      "date": "2026-12-15T13:19:29+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
       "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
       "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
       "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas",
       "date": "2026-12-15T18:05:00+05:30",
       "source": "The Hacker News",
       "score": 2
-    },
-    {
-      "titre": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "lien": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-      "resume": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-      "date": "2026-12-15T11:29:22+00:00",
-      "source": "SecurityWeek",
-      "score": 7
     },
     {
       "titre": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -105,22 +169,6 @@
       "date": "2026-12-14T22:22:05+05:30",
       "source": "The Hacker News",
       "score": 7
-    },
-    {
-      "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "resume": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...",
-      "date": "2026-12-14T11:36:17-05:00",
-      "source": "BleepingComputer",
-      "score": 7
-    },
-    {
-      "titre": "Backup is now a security control: Building the 2027 MSP stack",
-      "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "resume": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [.",
-      "date": "2026-12-14T10:01:11-05:00",
-      "source": "BleepingComputer",
-      "score": 12
     },
     {
       "titre": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
@@ -219,22 +267,6 @@
       "score": 2
     },
     {
-      "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "resume": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interf",
-      "date": "2026-12-10T11:55:53+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "resume": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engin",
-      "date": "2026-12-10T11:50:08+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
       "lien": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
       "resume": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
@@ -269,18 +301,10 @@
     {
       "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-      "resume": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, ",
+      "resume": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, M",
       "date": "2026-12-09T00:00:00+00:00",
       "source": "CERT-FR (alertes)",
       "score": 2
-    },
-    {
-      "titre": "LG battery biz pulls plug on factories worldwide after cyberattack",
-      "lien": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
-      "resume": "Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion",
-      "date": "2026-12-07T14:15:00+01:00",
-      "source": "The Register (sécurité)",
-      "score": 3
     },
     {
       "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
@@ -288,6 +312,14 @@
       "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement",
       "date": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR (alertes)",
+      "score": 2
+    },
+    {
+      "titre": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "resume": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "date": "2026-11-25T00:00:00+00:00",
+      "source": "CERT-FR (avis)",
       "score": 2
     },
     {
