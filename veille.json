@@ -1,7 +1,79 @@
 {
-  "maj": "2026-12-14T23:44:26.176043+00:00",
+  "maj": "2026-12-16T01:41:13.839852+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "lien": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "resume": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+      "date": "2026-12-15T23:21:04+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
+    {
+      "titre": "Trend Micro discloses data breach after NemesIIS attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "resume": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "date": "2026-12-15T11:00:30-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+      "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+      "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
+      "date": "2026-12-15T15:00:04+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "lien": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "resume": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on Securit",
+      "date": "2026-12-15T13:24:51+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "lien": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "resume": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+      "date": "2026-12-15T13:19:29+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas",
+      "date": "2026-12-15T18:05:00+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "lien": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "resume": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+      "date": "2026-12-15T11:29:22+00:00",
+      "source": "SecurityWeek",
+      "score": 7
+    },
+    {
+      "titre": "Woolworths reports $180 million sales loss after cyberattacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "resume": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "date": "2026-12-15T06:14:19-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "resume": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "date": "2026-12-15T03:55:30-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
     {
       "titre": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
       "lien": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
@@ -59,30 +131,6 @@
       "score": 5
     },
     {
-      "titre": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "lien": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "resume": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
-      "date": "2026-12-14T14:27:10+00:00",
-      "source": "SecurityWeek",
-      "score": 5
-    },
-    {
-      "titre": "Critical Vite Vulnerability Exploited Before CVE Publication",
-      "lien": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-      "resume": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
-      "date": "2026-12-14T13:30:05+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "lien": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-      "resume": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
-      "date": "2026-12-14T12:53:15+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
       "titre": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
       "lien": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
       "resume": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
@@ -107,22 +155,6 @@
       "score": 2
     },
     {
-      "titre": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-      "lien": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-      "resume": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
-      "date": "2026-12-14T11:03:06+00:00",
-      "source": "SecurityWeek",
-      "score": 5
-    },
-    {
-      "titre": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-      "lien": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-      "resume": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
-      "date": "2026-12-14T11:00:00+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
       "titre": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
       "lien": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
       "resume": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
@@ -136,14 +168,6 @@
       "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
       "date": "2026-12-13T07:32:24+00:00",
       "source": "ZATAZ",
-      "score": 2
-    },
-    {
-      "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "resume": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "date": "2026-12-12T10:16:54-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {
@@ -235,22 +259,6 @@
       "score": 2
     },
     {
-      "titre": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "resume": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu",
-      "date": "2026-12-09T16:56:24+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "lien": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "resume": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748",
-      "date": "2026-12-09T12:12:54+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
       "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer un contournement de l'authentification de l'interface de gestion et une exécution",
@@ -275,27 +283,11 @@
       "score": 3
     },
     {
-      "titre": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
-      "lien": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
-      "resume": "But, hey, it's never too early to start moving to better encryption",
-      "date": "2026-12-07T12:45:00+01:00",
-      "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
       "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
       "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement",
       "date": "2026-12-07T00:00:00+00:00",
       "source": "CERT-FR (alertes)",
-      "score": 2
-    },
-    {
-      "titre": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-      "lien": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
-      "resume": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
-      "date": "2026-12-04T08:03:00+01:00",
-      "source": "The Register (sécurité)",
       "score": 2
     },
     {

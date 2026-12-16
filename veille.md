@@ -1,4 +1,67 @@
-# Veille du 14/12/2026 : ransomwares et résilience
+# Veille du 16/12/2026 : ransomwares et résilience
+
+## Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets
+- Source : The Register (sécurité) (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
+
+CISA adds CVE-2026-123903 to Known Exploited Vulns list
+
+## Trend Micro discloses data breach after NemesIIS attacks
+- Source : BleepingComputer (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
+
+Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]
+
+## Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire
+- Source : ZATAZ (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/retrospective-2026-cybercriminalite/
+
+Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .
+
+## Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores
+- Source : SecurityWeek (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/
+
+The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on Securit
+
+## EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks
+- Source : SecurityWeek (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/
+
+The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .
+
+## Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+- Source : The Hacker News (15/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+
+An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas
+
+## Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested
+- Source : SecurityWeek (15/12/2026)
+- Pertinence : 7
+- Lien : https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
+
+Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .
+
+## Woolworths reports $180 million sales loss after cyberattacks
+- Source : BleepingComputer (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/
+
+Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]
+
+## Hackers automate NemesIIS exploitation with self-spreading malware
+- Source : BleepingComputer (15/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
+
+New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]
 
 ## Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw
 - Source : The Register (sécurité) (14/12/2026)
@@ -49,27 +112,6 @@ Ransomware attackers are targeting backup infrastructure to destroy recovery opt
 
 Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
 
-## Suspected Kazu Ransomware Operator Arrested in Morocco
-- Source : SecurityWeek (14/12/2026)
-- Pertinence : 5
-- Lien : https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/
-
-Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .
-
-## Critical Vite Vulnerability Exploited Before CVE Publication
-- Source : SecurityWeek (14/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/
-
-Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .
-
-## Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks
-- Source : SecurityWeek (14/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/
-
-The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .
-
 ## UK nuclear fusion agency pulls plug on Microsoft services after cyberattack
 - Source : The Register (sécurité) (14/12/2026)
 - Pertinence : 2
@@ -91,20 +133,6 @@ Ransomware group n0n claims responsibility for attack, as well as hits on 40 oth
 
 Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .
 
-## US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
-- Source : SecurityWeek (14/12/2026)
-- Pertinence : 5
-- Lien : https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/
-
-A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .
-
-## British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June
-- Source : SecurityWeek (14/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/
-
-The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .
-
 ## Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks
 - Source : The Register (sécurité) (14/12/2026)
 - Pertinence : 2
@@ -118,13 +146,6 @@ PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more
 - Lien : https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/
 
 Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .
-
-## AI-powered cyberattacks can be disrupted by Tetris, Breakout
-- Source : BleepingComputer (12/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
-
-AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
 
 ## Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
 - Source : The Hacker News (11/12/2026)
@@ -203,20 +224,6 @@ The Gentlemen came calling and the AI chipmaker didn't answer
 
 Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-p
 
-## Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
-- Source : The Hacker News (09/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
-
-A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu
-
-## Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request
-- Source : The Hacker News (09/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
-
-A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748
-
 ## Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)
 - Source : CERT-FR (alertes) (09/12/2026)
 - Pertinence : 2
@@ -238,26 +245,12 @@ Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vul
 
 Tesla and GM supplier scrambles to restore production as wider LG Group investigates suspected intrusion
 
-## Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?
-- Source : The Register (sécurité) (07/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769
-
-But, hey, it's never too early to start moving to better encryption
-
 ## Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)
 - Source : CERT-FR (alertes) (07/12/2026)
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/
 
 Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement
-
-## Woolworths suspends loyalty program as 14 million members’ PII compromised
-- Source : The Register (sécurité) (04/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540
-
-Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk
 
 ## CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
 - Source : Krebs on Security (21/11/2026)
