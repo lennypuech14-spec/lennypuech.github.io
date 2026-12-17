@@ -1,4 +1,74 @@
-# Veille du 16/12/2026 : ransomwares et résilience
+# Veille du 17/12/2026 : ransomwares et résilience
+
+## Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
+- Source : SecurityWeek (17/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
+
+Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .
+
+## Abbott Data Breach Reportedly Impacts 14.5 Million People
+- Source : SecurityWeek (17/12/2026)
+- Pertinence : 3
+- Lien : https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
+
+Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .
+
+## Code Execution Flaw in Cisco Firewalls Exploited in Attacks
+- Source : SecurityWeek (17/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
+
+CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .
+
+## Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
+- Source : The Hacker News (17/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+
+A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthent
+
+## Redis recovering after attackers creamed creds, boosted backups
+- Source : The Register (sécurité) (17/12/2026)
+- Pertinence : 3
+- Lien : https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186
+
+Database outfit confident this didn’t escalate to a supply chain attack
+
+## US Justice Department confirms cyberattack amid AI hacking wave
+- Source : BleepingComputer (16/12/2026)
+- Pertinence : 4
+- Lien : https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
+
+## Luxury watchmaker OMEGA discloses data breach impacting customers
+- Source : BleepingComputer (16/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+
+Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
+
+## Hostelworld data breach exposes guest bookings, contact details
+- Source : BleepingComputer (16/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+
+Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]
+
+## Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks
+- Source : BleepingComputer (16/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
+
+Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]
+
+## Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls
+- Source : The Hacker News (17/12/2026)
+- Pertinence : 3
+- Lien : https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+
+A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the 
 
 ## Recently Patched FortiWeb Vulnerability Comes Under Attack
 - Source : SecurityWeek (16/12/2026)
@@ -28,13 +98,6 @@ GitLab has released security updates for Community Edition (CE) and Enterprise E
 
 CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .
 
-## Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems
-- Source : SecurityWeek (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/
-
-The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .
-
 ## Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
 - Source : The Hacker News (16/12/2026)
 - Pertinence : 2
@@ -56,20 +119,6 @@ UK has previously attributed energy sector intrusions to the same FSB unit, leav
 
 Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [...]
 
-## CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day
-- Source : SecurityWeek (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/
-
-The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .
-
-## CISA: Ransomware gangs now exploiting VMware auth bypass flaw
-- Source : BleepingComputer (16/12/2026)
-- Pertinence : 6
-- Lien : https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
-
-Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
-
 ## AI Attack Tools are Making Margin Calls on Tech Debt
 - Source : Krebs on Security (16/12/2026)
 - Pertinence : 3
@@ -84,13 +133,6 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 
 CISA adds CVE-2026-123903 to Known Exploited Vulns list
 
-## Trend Micro discloses data breach after NemesIIS attacks
-- Source : BleepingComputer (15/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
-
-Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]
-
 ## Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire
 - Source : ZATAZ (15/12/2026)
 - Pertinence : 2
@@ -104,20 +146,6 @@ Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotag
 - Lien : https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
 
 An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas
-
-## Woolworths reports $180 million sales loss after cyberattacks
-- Source : BleepingComputer (15/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/
-
-Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]
-
-## Hackers automate NemesIIS exploitation with self-spreading malware
-- Source : BleepingComputer (15/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
-
-New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]
 
 ## Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw
 - Source : The Register (sécurité) (14/12/2026)
@@ -185,7 +213,7 @@ PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more
 ## Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions
 - Source : ZATAZ (13/12/2026)
 - Pertinence : 2
-- Lien : https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/
+- Lien : https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/
 
 Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .
 
@@ -196,40 +224,12 @@ Bercy suspend ses services informatiques après une cyberattaque. Microsoft conf
 
 Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit
 
-## Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
-- Source : The Hacker News (11/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
-
-Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper res
-
 ## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
 - Source : CERT-FR (avis) (11/12/2026)
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/
 
 Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.
-
-## Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
-- Source : The Hacker News (11/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
-
-A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. 
-
-## Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
-- Source : The Hacker News (10/12/2026)
-- Pertinence : 3
-- Lien : https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
-
-Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. "An improper va
-
-## Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
-- Source : The Hacker News (10/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
-
-A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber r
 
 ## Australian minister likens cyberattacks to wildfires: manageable but inevitable
 - Source : The Register (sécurité) (10/12/2026)

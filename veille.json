@@ -1,7 +1,87 @@
 {
-  "maj": "2026-12-16T16:25:30.075433+00:00",
+  "maj": "2026-12-17T11:59:53.980400+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "lien": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "resume": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+      "date": "2026-12-17T11:53:15+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "lien": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "resume": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+      "date": "2026-12-17T10:54:33+00:00",
+      "source": "SecurityWeek",
+      "score": 3
+    },
+    {
+      "titre": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "lien": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "resume": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+      "date": "2026-12-17T10:37:49+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "resume": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthent",
+      "date": "2026-12-17T10:46:22+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Redis recovering after attackers creamed creds, boosted backups",
+      "lien": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "resume": "Database outfit confident this didn’t escalate to a supply chain attack",
+      "date": "2026-12-17T04:56:04+01:00",
+      "source": "The Register (sécurité)",
+      "score": 3
+    },
+    {
+      "titre": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "lien": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "resume": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "date": "2026-12-16T20:34:34-05:00",
+      "source": "BleepingComputer",
+      "score": 4
+    },
+    {
+      "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "resume": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "date": "2026-12-16T17:32:21-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Hostelworld data breach exposes guest bookings, contact details",
+      "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "resume": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "date": "2026-12-16T16:37:40-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "resume": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "date": "2026-12-16T14:04:36-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "resume": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the ",
+      "date": "2026-12-17T00:19:03+05:30",
+      "source": "The Hacker News",
+      "score": 3
+    },
     {
       "titre": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "lien": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
@@ -35,14 +115,6 @@
       "score": 2
     },
     {
-      "titre": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-      "lien": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-      "resume": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-      "date": "2026-12-16T11:08:31+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
       "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
       "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
       "resume": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication ",
@@ -67,22 +139,6 @@
       "score": 2
     },
     {
-      "titre": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "lien": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-      "resume": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-      "date": "2026-12-16T09:30:43+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "resume": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "date": "2026-12-16T03:29:14-05:00",
-      "source": "BleepingComputer",
-      "score": 6
-    },
-    {
       "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusio",
@@ -99,14 +155,6 @@
       "score": 2
     },
     {
-      "titre": "Trend Micro discloses data breach after NemesIIS attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "resume": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "date": "2026-12-15T11:00:30-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
       "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
       "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
       "resume": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
@@ -120,22 +168,6 @@
       "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas",
       "date": "2026-12-15T18:05:00+05:30",
       "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Woolworths reports $180 million sales loss after cyberattacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "resume": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "date": "2026-12-15T06:14:19-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "resume": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "date": "2026-12-15T03:55:30-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {
@@ -212,7 +244,7 @@
     },
     {
       "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+      "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/",
       "resume": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
       "date": "2026-12-13T07:32:24+00:00",
       "source": "ZATAZ",
@@ -227,43 +259,11 @@
       "score": 2
     },
     {
-      "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper res",
-      "date": "2026-12-11T10:33:54+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
       "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
       "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
       "resume": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
       "date": "2026-12-11T00:00:00+00:00",
       "source": "CERT-FR (avis)",
-      "score": 2
-    },
-    {
-      "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "resume": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. ",
-      "date": "2026-12-11T00:14:25+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "resume": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper va",
-      "date": "2026-12-10T23:48:28+05:30",
-      "source": "The Hacker News",
-      "score": 3
-    },
-    {
-      "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "resume": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber r",
-      "date": "2026-12-10T19:30:57+05:30",
-      "source": "The Hacker News",
       "score": 2
     },
     {
