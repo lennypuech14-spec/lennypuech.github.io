@@ -1,4 +1,95 @@
-# Veille du 17/12/2026 : ransomwares et résilience
+# Veille du 18/12/2026 : ransomwares et résilience
+
+## New Barracuda ESG vulnerability exploited in zero-day attacks
+- Source : BleepingComputer (18/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
+
+Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]
+
+## Cormeilles-en-Parisis : Majin diffuse 225 979 documents
+- Source : ZATAZ (18/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/
+
+Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .
+
+## Barracuda Warns of Third Exploited ESG Vulnerability Since November
+- Source : SecurityWeek (18/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/
+
+Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .
+
+## Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
+- Source : The Hacker News (18/12/2026)
+- Pertinence : 3
+- Lien : https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
+
+Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privile
+
+## Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
+- Source : The Hacker News (18/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+
+ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw 
+
+## SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+- Source : The Hacker News (18/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+
+SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of aut
+
+## Cisco inferno: 10.0-rated firewall flaw already under attack
+- Source : The Register (sécurité) (18/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544
+
+CVE-2026-131524 allows attackers to get root and run rampant
+
+## Inception joins the ARTEX hacking party
+- Source : The Register (sécurité) (17/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534
+
+Unit 42 spotted the extortionists using the AI framework to target orgs
+
+## Redis suffers security breach exposing customer database backups
+- Source : BleepingComputer (17/12/2026)
+- Pertinence : 3
+- Lien : https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+
+Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
+
+## NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback
+- Source : ZATAZ (17/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/nis2-victimes-cyberattaques/
+
+NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .
+
+## NemesIIS exploitation: From reconnaissance to ransomware
+- Source : BleepingComputer (17/12/2026)
+- Pertinence : 5
+- Lien : https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/
+
+NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitatio
+
+## US Justice Department Reportedly Hacked via NemesIIS Vulnerability
+- Source : SecurityWeek (17/12/2026)
+- Pertinence : 4
+- Lien : https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
+
+Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .
+
+## MySQL database dump left online for anyone to download
+- Source : The Register (sécurité) (17/12/2026)
+- Pertinence : 3
+- Lien : https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143
+
+Don't put your .sql backups in the public web root
 
 ## Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
 - Source : SecurityWeek (17/12/2026)
@@ -35,33 +126,12 @@ A newly patched critical security flaw impacting Fortinet FortiWeb has come unde
 
 Database outfit confident this didn’t escalate to a supply chain attack
 
-## US Justice Department confirms cyberattack amid AI hacking wave
-- Source : BleepingComputer (16/12/2026)
+## Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)
+- Source : CERT-FR (alertes) (17/12/2026)
 - Pertinence : 4
-- Lien : https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/
 
-The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
-
-## Luxury watchmaker OMEGA discloses data breach impacting customers
-- Source : BleepingComputer (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
-
-Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]
-
-## Hostelworld data breach exposes guest bookings, contact details
-- Source : BleepingComputer (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
-
-Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]
-
-## Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks
-- Source : BleepingComputer (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
-
-Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]
+Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authe
 
 ## Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls
 - Source : The Hacker News (17/12/2026)
@@ -70,33 +140,12 @@ Cisco is warning of a maximum-severity remote code execution vulnerability in it
 
 A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the 
 
-## Recently Patched FortiWeb Vulnerability Comes Under Attack
-- Source : SecurityWeek (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/
-
-Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .
-
-## Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents
-- Source : SecurityWeek (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
-
-Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .
-
 ## GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
 - Source : The Hacker News (16/12/2026)
 - Pertinence : 2
 - Lien : https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
 
 GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool ver
-
-## Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks
-- Source : SecurityWeek (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/
-
-CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .
 
 ## Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
 - Source : The Hacker News (16/12/2026)
@@ -111,13 +160,6 @@ Threat actors are actively exploiting a now-patched, maximum-severity security f
 - Lien : https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656
 
 UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different
-
-## Allstate blames service disruptions on AI-driven cyberattacks
-- Source : BleepingComputer (16/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/
-
-Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [...]
 
 ## AI Attack Tools are Making Margin Calls on Tech Debt
 - Source : Krebs on Security (16/12/2026)
@@ -196,13 +238,6 @@ Britain's national fusion lab says incident is contained, but full extent of bre
 
 Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations
 
-## Des jeux vidéo pour ralentir les cyberattaques par agent IA
-- Source : ZATAZ (14/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/agent-ia-jeu-video/
-
-Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .
-
 ## Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks
 - Source : The Register (sécurité) (14/12/2026)
 - Pertinence : 2
@@ -210,40 +245,12 @@ Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au 
 
 PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more
 
-## Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions
-- Source : ZATAZ (13/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/
-
-Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .
-
-## Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
-- Source : The Hacker News (11/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
-
-Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit
-
 ## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
 - Source : CERT-FR (avis) (11/12/2026)
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/
 
 Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.
-
-## Australian minister likens cyberattacks to wildfires: manageable but inevitable
-- Source : The Register (sécurité) (10/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760
-
-More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked
-
-## Nvidia blames ransomware gang's leak on third-party supplier
-- Source : The Register (sécurité) (10/12/2026)
-- Pertinence : 5
-- Lien : https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739
-
-The Gentlemen came calling and the AI chipmaker didn't answer
 
 ## Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)
 - Source : CERT-FR (alertes) (10/12/2026)
@@ -264,7 +271,7 @@ Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vul
 - Pertinence : 2
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/
 
-[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, M
+[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éd
 
 ## Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)
 - Source : CERT-FR (alertes) (07/12/2026)
@@ -286,18 +293,4 @@ De multiples vulnérabilités ont été découvertes dans les produits VMware. C
 - Lien : https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
 
 The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p
-
-## Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)
-- Source : CERT-FR (alertes) (18/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/
-
-Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en 
-
-## Vulnérabilité dans Oracle Java SE (18 novembre 2026)
-- Source : CERT-FR (alertes) (18/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/
-
-Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de
 
