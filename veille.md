@@ -1,4 +1,18 @@
-# Veille du 18/12/2026 : ransomwares et résilience
+# Veille du 19/12/2026 : ransomwares et résilience
+
+## Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+- Source : The Hacker News (19/12/2026)
+- Pertinence : 3
+- Lien : https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of 
+
+## Polish energy giants hit by cyberattacks disrupting gas station sales
+- Source : BleepingComputer (18/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
+
+Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]
 
 ## New Barracuda ESG vulnerability exploited in zero-day attacks
 - Source : BleepingComputer (18/12/2026)
@@ -42,6 +56,13 @@ ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI 
 
 SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of aut
 
+## Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)
+- Source : CERT-FR (alertes) (18/12/2026)
+- Pertinence : 2
+- Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/
+
+Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareil
+
 ## Cisco inferno: 10.0-rated firewall flaw already under attack
 - Source : The Register (sécurité) (18/12/2026)
 - Pertinence : 2
@@ -77,40 +98,12 @@ NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback rép
 
 NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitatio
 
-## US Justice Department Reportedly Hacked via NemesIIS Vulnerability
-- Source : SecurityWeek (17/12/2026)
-- Pertinence : 4
-- Lien : https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
-
-Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .
-
 ## MySQL database dump left online for anyone to download
 - Source : The Register (sécurité) (17/12/2026)
 - Pertinence : 3
 - Lien : https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143
 
 Don't put your .sql backups in the public web root
-
-## Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
-- Source : SecurityWeek (17/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
-
-Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .
-
-## Abbott Data Breach Reportedly Impacts 14.5 Million People
-- Source : SecurityWeek (17/12/2026)
-- Pertinence : 3
-- Lien : https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
-
-Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .
-
-## Code Execution Flaw in Cisco Firewalls Exploited in Attacks
-- Source : SecurityWeek (17/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
-
-CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .
 
 ## Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
 - Source : The Hacker News (17/12/2026)
@@ -196,26 +189,12 @@ An agentic threat actor is exploiting a newly patched critical security flaw imp
 
 From break-in to webshell and SYSTEM-level execution in under 13 hours
 
-## Rançongiciel Akira, une opération vise ses hébergeurs
-- Source : ZATAZ (14/12/2026)
-- Pertinence : 5
-- Lien : https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/
-
-L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .
-
 ## Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'
 - Source : The Register (sécurité) (14/12/2026)
 - Pertinence : 4
 - Lien : https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
 
 Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course
-
-## Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
-- Source : The Hacker News (14/12/2026)
-- Pertinence : 7
-- Lien : https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
-
-An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on D
 
 ## Microsoft's NemesIIS nightmare deepens as ransomware crews pile in
 - Source : The Register (sécurité) (14/12/2026)

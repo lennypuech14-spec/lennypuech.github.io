@@ -1,7 +1,23 @@
 {
-  "maj": "2026-12-18T11:42:36.429698+00:00",
+  "maj": "2026-12-19T11:09:51.675979+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of ",
+      "date": "2026-12-19T12:19:06+05:30",
+      "source": "The Hacker News",
+      "score": 3
+    },
+    {
+      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "date": "2026-12-18T15:12:09-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
     {
       "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
@@ -51,6 +67,14 @@
       "score": 2
     },
     {
+      "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareil",
+      "date": "2026-12-18T00:00:00+00:00",
+      "source": "CERT-FR (alertes)",
+      "score": 2
+    },
+    {
       "titre": "Cisco inferno: 10.0-rated firewall flaw already under attack",
       "lien": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
       "resume": "CVE-2026-131524 allows attackers to get root and run rampant",
@@ -91,44 +115,12 @@
       "score": 5
     },
     {
-      "titre": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "lien": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "resume": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "date": "2026-12-17T12:34:51+00:00",
-      "source": "SecurityWeek",
-      "score": 4
-    },
-    {
       "titre": "MySQL database dump left online for anyone to download",
       "lien": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
       "resume": "Don't put your .sql backups in the public web root",
       "date": "2026-12-17T13:27:00+01:00",
       "source": "The Register (sécurité)",
       "score": 3
-    },
-    {
-      "titre": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "lien": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "resume": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-      "date": "2026-12-17T11:53:15+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-      "lien": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-      "resume": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-      "date": "2026-12-17T10:54:33+00:00",
-      "source": "SecurityWeek",
-      "score": 3
-    },
-    {
-      "titre": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-      "lien": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-      "resume": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-      "date": "2026-12-17T10:37:49+00:00",
-      "source": "SecurityWeek",
-      "score": 2
     },
     {
       "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
@@ -227,28 +219,12 @@
       "score": 3
     },
     {
-      "titre": "Rançongiciel Akira, une opération vise ses hébergeurs",
-      "lien": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-      "resume": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
-      "date": "2026-12-14T17:44:50+00:00",
-      "source": "ZATAZ",
-      "score": 5
-    },
-    {
       "titre": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
       "lien": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
       "resume": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
       "date": "2026-12-14T18:10:38+01:00",
       "source": "The Register (sécurité)",
       "score": 4
-    },
-    {
-      "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "resume": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on D",
-      "date": "2026-12-14T22:22:05+05:30",
-      "source": "The Hacker News",
-      "score": 7
     },
     {
       "titre": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
