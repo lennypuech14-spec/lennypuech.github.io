@@ -1,4 +1,11 @@
-# Veille du 19/12/2026 : ransomwares et résilience
+# Veille du 20/12/2026 : ransomwares et résilience
+
+## Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
+- Source : SecurityWeek (19/12/2026)
+- Pertinence : 3
+- Lien : https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/
+
+Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .
 
 ## Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
 - Source : The Hacker News (19/12/2026)
@@ -20,13 +27,6 @@ Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks t
 - Lien : https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
 
 Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]
-
-## Cormeilles-en-Parisis : Majin diffuse 225 979 documents
-- Source : ZATAZ (18/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/
-
-Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .
 
 ## Barracuda Warns of Third Exploited ESG Vulnerability Since November
 - Source : SecurityWeek (18/12/2026)
@@ -83,20 +83,6 @@ Unit 42 spotted the extortionists using the AI framework to target orgs
 - Lien : https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
 
 Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
-
-## NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback
-- Source : ZATAZ (17/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/nis2-victimes-cyberattaques/
-
-NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .
-
-## NemesIIS exploitation: From reconnaissance to ransomware
-- Source : BleepingComputer (17/12/2026)
-- Pertinence : 5
-- Lien : https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/
-
-NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitatio
 
 ## MySQL database dump left online for anyone to download
 - Source : The Register (sécurité) (17/12/2026)
@@ -167,13 +153,6 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 - Lien : https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
 
 CISA adds CVE-2026-123903 to Known Exploited Vulns list
-
-## Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire
-- Source : ZATAZ (15/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/retrospective-2026-cybercriminalite/
-
-Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .
 
 ## Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
 - Source : The Hacker News (15/12/2026)
