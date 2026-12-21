@@ -1,7 +1,15 @@
 {
-  "maj": "2026-12-20T11:18:24.735390+00:00",
+  "maj": "2026-12-21T13:42:08.416092+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "lien": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "resume": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+      "date": "2026-12-21T10:40:10+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
     {
       "titre": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "lien": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -32,14 +40,6 @@
       "resume": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
       "date": "2026-12-18T06:24:48-05:00",
       "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "lien": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "resume": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-      "date": "2026-12-18T09:12:30+00:00",
-      "source": "SecurityWeek",
       "score": 2
     },
     {
@@ -89,14 +89,6 @@
       "date": "2026-12-17T23:28:50+01:00",
       "source": "The Register (sécurité)",
       "score": 2
-    },
-    {
-      "titre": "Redis suffers security breach exposing customer database backups",
-      "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "date": "2026-12-17T14:24:00-05:00",
-      "source": "BleepingComputer",
-      "score": 3
     },
     {
       "titre": "MySQL database dump left online for anyone to download",
@@ -176,14 +168,6 @@
       "resume": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
       "date": "2026-12-15T23:21:04+01:00",
       "source": "The Register (sécurité)",
-      "score": 2
-    },
-    {
-      "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "resume": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas",
-      "date": "2026-12-15T18:05:00+05:30",
-      "source": "The Hacker News",
       "score": 2
     },
     {
@@ -281,14 +265,6 @@
       "date": "2026-11-25T00:00:00+00:00",
       "source": "CERT-FR (avis)",
       "score": 2
-    },
-    {
-      "titre": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "lien": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "resume": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p",
-      "date": "2026-11-21T00:36:39+00:00",
-      "source": "Krebs on Security",
-      "score": 6
     }
   ]
 }

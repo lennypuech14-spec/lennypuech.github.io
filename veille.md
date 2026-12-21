@@ -1,4 +1,11 @@
-# Veille du 20/12/2026 : ransomwares et résilience
+# Veille du 21/12/2026 : ransomwares et résilience
+
+## British Tax Agency Data Breach Impacts 8.5 Million
+- Source : SecurityWeek (21/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/
+
+HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .
 
 ## Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
 - Source : SecurityWeek (19/12/2026)
@@ -27,13 +34,6 @@ Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks t
 - Lien : https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
 
 Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]
-
-## Barracuda Warns of Third Exploited ESG Vulnerability Since November
-- Source : SecurityWeek (18/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/
-
-Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .
 
 ## Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
 - Source : The Hacker News (18/12/2026)
@@ -76,13 +76,6 @@ CVE-2026-131524 allows attackers to get root and run rampant
 - Lien : https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534
 
 Unit 42 spotted the extortionists using the AI framework to target orgs
-
-## Redis suffers security breach exposing customer database backups
-- Source : BleepingComputer (17/12/2026)
-- Pertinence : 3
-- Lien : https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
-
-Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
 
 ## MySQL database dump left online for anyone to download
 - Source : The Register (sécurité) (17/12/2026)
@@ -153,13 +146,6 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 - Lien : https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
 
 CISA adds CVE-2026-123903 to Known Exploited Vulns list
-
-## Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
-- Source : The Hacker News (15/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
-
-An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas
 
 ## Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw
 - Source : The Register (sécurité) (14/12/2026)
@@ -244,11 +230,4 @@ Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vu
 - Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/
 
 De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.
-
-## CTO of ‘RansomwareHelp’ Indicted for Wire Fraud
-- Source : Krebs on Security (21/11/2026)
-- Pertinence : 6
-- Lien : https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
-
-The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use "advanced cryptographic tools" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply p
 
