@@ -1,18 +1,95 @@
-# Veille du 21/12/2026 : ransomwares et résilience
+# Veille du 22/12/2026 : ransomwares et résilience
 
-## British Tax Agency Data Breach Impacts 8.5 Million
-- Source : SecurityWeek (21/12/2026)
+## Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners
+- Source : SecurityWeek (22/12/2026)
 - Pertinence : 2
-- Lien : https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/
+- Lien : https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/
 
-HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .
+AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .
 
-## Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
-- Source : SecurityWeek (19/12/2026)
+## Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+- Source : BleepingComputer (22/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+
+Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
+
+## Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
+- Source : SecurityWeek (22/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/
+
+Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .
+
+## Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack
+- Source : SecurityWeek (22/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
+
+The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .
+
+## US charges ShinyHunters members with operating BreachForums hacker forum
+- Source : BleepingComputer (22/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/
+
+The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]
+
+## U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
+- Source : The Hacker News (22/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
+
+The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2
+
+## Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack
+- Source : SecurityWeek (22/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/
+
+OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .
+
+## Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
+- Source : The Hacker News (22/12/2026)
 - Pertinence : 3
-- Lien : https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/
+- Lien : https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
 
-Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .
+Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when p
+
+## ShinyHunters : les révélations de la justice néerlandaise
+- Source : ZATAZ (21/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/
+
+ShinyHunters : un "chef" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .
+
+## Cyberattaque : les données d’AlphaTango dérobées
+- Source : ZATAZ (21/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/alphatango/
+
+AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .
+
+## Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
+- Source : Krebs on Security (21/12/2026)
+- Pertinence : 2
+- Lien : https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+
+The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Net
+
+## ShinyHunters : deux Français inculpés aux États-Unis
+- Source : ZATAZ (21/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/
+
+ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .
+
+## 2026: The Year Cybersecurity Changed Speed
+- Source : SecurityWeek (21/12/2026)
+- Pertinence : 3
+- Lien : https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/
+
+AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on Secu
 
 ## Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
 - Source : The Hacker News (19/12/2026)
@@ -20,20 +97,6 @@ Acronis warns that two high-severity local privilege escalation flaws have been 
 - Lien : https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
 
 The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of 
-
-## Polish energy giants hit by cyberattacks disrupting gas station sales
-- Source : BleepingComputer (18/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
-
-Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]
-
-## New Barracuda ESG vulnerability exploited in zero-day attacks
-- Source : BleepingComputer (18/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
-
-Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]
 
 ## Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
 - Source : The Hacker News (18/12/2026)
@@ -111,20 +174,6 @@ Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulné
 - Lien : https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
 
 A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the 
-
-## GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
-- Source : The Hacker News (16/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
-
-GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool ver
-
-## Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
-- Source : The Hacker News (16/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
-
-Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication 
 
 ## Downing Street's 'first' Russian cyberattack claim needs some explaining
 - Source : The Register (sécurité) (16/12/2026)

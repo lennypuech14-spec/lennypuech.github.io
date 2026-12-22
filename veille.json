@@ -1,20 +1,108 @@
 {
-  "maj": "2026-12-21T13:42:08.416092+00:00",
+  "maj": "2026-12-22T13:05:27.259204+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
     {
-      "titre": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "lien": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-      "resume": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-      "date": "2026-12-21T10:40:10+00:00",
+      "titre": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "lien": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "resume": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+      "date": "2026-12-22T12:18:55+00:00",
       "source": "SecurityWeek",
       "score": 2
     },
     {
-      "titre": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-      "lien": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-      "resume": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
-      "date": "2026-12-19T12:58:06+00:00",
+      "titre": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "resume": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "date": "2026-12-22T06:11:31-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "lien": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "resume": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+      "date": "2026-12-22T10:50:26+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "lien": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "resume": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+      "date": "2026-12-22T09:44:41+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "resume": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "date": "2026-12-22T04:01:11-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "resume": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2",
+      "date": "2026-12-22T13:03:08+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "lien": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "resume": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+      "date": "2026-12-22T07:06:58+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "resume": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when p",
+      "date": "2026-12-22T08:09:40+05:30",
+      "source": "The Hacker News",
+      "score": 3
+    },
+    {
+      "titre": "ShinyHunters : les révélations de la justice néerlandaise",
+      "lien": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+      "resume": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+      "date": "2026-12-21T23:38:19+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "Cyberattaque : les données d’AlphaTango dérobées",
+      "lien": "https://www.zataz.com/alphatango/",
+      "resume": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+      "date": "2026-12-21T23:11:33+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "lien": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "resume": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Net",
+      "date": "2026-12-21T23:05:56+00:00",
+      "source": "Krebs on Security",
+      "score": 2
+    },
+    {
+      "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
+      "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+      "resume": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
+      "date": "2026-12-21T21:46:33+00:00",
+      "source": "ZATAZ",
+      "score": 2
+    },
+    {
+      "titre": "2026: The Year Cybersecurity Changed Speed",
+      "lien": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "resume": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on Secu",
+      "date": "2026-12-21T14:00:00+00:00",
       "source": "SecurityWeek",
       "score": 3
     },
@@ -25,22 +113,6 @@
       "date": "2026-12-19T12:19:06+05:30",
       "source": "The Hacker News",
       "score": 3
-    },
-    {
-      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "date": "2026-12-18T15:12:09-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "resume": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "date": "2026-12-18T06:24:48-05:00",
-      "source": "BleepingComputer",
-      "score": 2
     },
     {
       "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
@@ -129,22 +201,6 @@
       "date": "2026-12-17T00:19:03+05:30",
       "source": "The Hacker News",
       "score": 3
-    },
-    {
-      "titre": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "lien": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "resume": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool ver",
-      "date": "2026-12-16T16:54:34+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "resume": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication ",
-      "date": "2026-12-16T15:54:02+05:30",
-      "source": "The Hacker News",
-      "score": 2
     },
     {
       "titre": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
