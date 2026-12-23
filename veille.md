@@ -1,4 +1,32 @@
-# Veille du 22/12/2026 : ransomwares et résilience
+# Veille du 23/12/2026 : ransomwares et résilience
+
+## ServiceNow warns of AI Platform zero-day exploited in attacks
+- Source : BleepingComputer (23/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
+
+ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]
+
+## WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats
+- Source : The Hacker News (23/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html
+
+WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. 
+
+## USPS confirms cyberattack after 'The Cabal' claims data theft
+- Source : BleepingComputer (22/12/2026)
+- Pertinence : 4
+- Lien : https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+
+The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
+
+## Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks
+- Source : SecurityWeek (22/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/
+
+The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on Securit
 
 ## Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners
 - Source : SecurityWeek (22/12/2026)
@@ -14,20 +42,6 @@ AdvancedMD took its cloud platform offline after detecting unauthorized activity
 
 Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
 
-## Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
-- Source : SecurityWeek (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/
-
-Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .
-
-## Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack
-- Source : SecurityWeek (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
-
-The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .
-
 ## US charges ShinyHunters members with operating BreachForums hacker forum
 - Source : BleepingComputer (22/12/2026)
 - Pertinence : 2
@@ -41,13 +55,6 @@ The US Department of Justice announced charges against two French nationals for 
 - Lien : https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
 
 The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2
-
-## Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack
-- Source : SecurityWeek (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/
-
-OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .
 
 ## Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
 - Source : The Hacker News (22/12/2026)
@@ -83,13 +90,6 @@ The Department of Justice (DOJ) today unsealed an indictment against two French 
 - Lien : https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/
 
 ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .
-
-## 2026: The Year Cybersecurity Changed Speed
-- Source : SecurityWeek (21/12/2026)
-- Pertinence : 3
-- Lien : https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/
-
-AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on Secu
 
 ## Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
 - Source : The Hacker News (19/12/2026)
@@ -147,13 +147,6 @@ Unit 42 spotted the extortionists using the AI framework to target orgs
 
 Don't put your .sql backups in the public web root
 
-## Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching
-- Source : The Hacker News (17/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
-
-A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthent
-
 ## Redis recovering after attackers creamed creds, boosted backups
 - Source : The Register (sécurité) (17/12/2026)
 - Pertinence : 3
@@ -167,13 +160,6 @@ Database outfit confident this didn’t escalate to a supply chain attack
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/
 
 Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authe
-
-## Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls
-- Source : The Hacker News (17/12/2026)
-- Pertinence : 3
-- Lien : https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
-
-A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the 
 
 ## Downing Street's 'first' Russian cyberattack claim needs some explaining
 - Source : The Register (sécurité) (16/12/2026)
@@ -230,13 +216,6 @@ Britain's national fusion lab says incident is contained, but full extent of bre
 - Lien : https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
 
 Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations
-
-## Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks
-- Source : The Register (sécurité) (14/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
-
-PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more
 
 ## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
 - Source : CERT-FR (avis) (11/12/2026)
