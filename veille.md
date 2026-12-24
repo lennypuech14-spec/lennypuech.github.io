@@ -1,4 +1,11 @@
-# Veille du 23/12/2026 : ransomwares et résilience
+# Veille du 24/12/2026 : ransomwares et résilience
+
+## ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+- Source : SecurityWeek (24/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+
+A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
 
 ## ServiceNow warns of AI Platform zero-day exploited in attacks
 - Source : BleepingComputer (23/12/2026)
@@ -13,41 +20,6 @@ ServiceNow warned customers to patch a critical-severity zero-day vulnerability 
 - Lien : https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html
 
 WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. 
-
-## USPS confirms cyberattack after 'The Cabal' claims data theft
-- Source : BleepingComputer (22/12/2026)
-- Pertinence : 4
-- Lien : https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
-
-The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
-
-## Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks
-- Source : SecurityWeek (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/
-
-The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on Securit
-
-## Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners
-- Source : SecurityWeek (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/
-
-AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .
-
-## Ivanti shuts down ITSM cloud services after AI-driven cyberattack
-- Source : BleepingComputer (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
-
-Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
-
-## US charges ShinyHunters members with operating BreachForums hacker forum
-- Source : BleepingComputer (22/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/
-
-The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]
 
 ## U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
 - Source : The Hacker News (22/12/2026)
@@ -111,13 +83,6 @@ Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM
 - Lien : https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
 
 ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw 
-
-## SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
-- Source : The Hacker News (18/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
-
-SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of aut
 
 ## Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)
 - Source : CERT-FR (alertes) (18/12/2026)

@@ -1,7 +1,15 @@
 {
-  "maj": "2026-12-23T12:49:03.497304+00:00",
+  "maj": "2026-12-24T12:53:59.167124+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "lien": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "resume": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "date": "2026-12-24T12:19:04+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
     {
       "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
@@ -16,46 +24,6 @@
       "resume": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. ",
       "date": "2026-12-23T13:51:46+05:30",
       "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "lien": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "resume": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "date": "2026-12-22T10:36:47-05:00",
-      "source": "BleepingComputer",
-      "score": 4
-    },
-    {
-      "titre": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "lien": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "resume": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on Securit",
-      "date": "2026-12-22T13:33:46+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "lien": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "resume": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
-      "date": "2026-12-22T12:18:55+00:00",
-      "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "resume": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "date": "2026-12-22T06:11:31-05:00",
-      "source": "BleepingComputer",
-      "score": 2
-    },
-    {
-      "titre": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "resume": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "date": "2026-12-22T04:01:11-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {
@@ -127,14 +95,6 @@
       "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
       "resume": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw ",
       "date": "2026-12-18T10:51:43+05:30",
-      "source": "The Hacker News",
-      "score": 2
-    },
-    {
-      "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "resume": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of aut",
-      "date": "2026-12-18T10:51:26+05:30",
       "source": "The Hacker News",
       "score": 2
     },
