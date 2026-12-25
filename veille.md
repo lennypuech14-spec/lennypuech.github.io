@@ -1,4 +1,4 @@
-# Veille du 24/12/2026 : ransomwares et résilience
+# Veille du 25/12/2026 : ransomwares et résilience
 
 ## ScyllaDB Cloud Breach Exposes Customer Data and Source Code
 - Source : SecurityWeek (24/12/2026)
@@ -69,20 +69,6 @@ ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion
 - Lien : https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
 
 The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of 
-
-## Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks
-- Source : The Hacker News (18/12/2026)
-- Pertinence : 3
-- Lien : https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
-
-Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privile
-
-## Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
-- Source : The Hacker News (18/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
-
-ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw 
 
 ## Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)
 - Source : CERT-FR (alertes) (18/12/2026)
@@ -175,13 +161,6 @@ Researchers uncover evidence of US government compromises as crims exploit criti
 
 Britain's national fusion lab says incident is contained, but full extent of breach remains unclear
 
-## Remember Gumtree? Time to change that password
-- Source : The Register (sécurité) (14/12/2026)
-- Pertinence : 5
-- Lien : https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351
-
-Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations
-
 ## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
 - Source : CERT-FR (avis) (11/12/2026)
 - Pertinence : 2
@@ -216,11 +195,4 @@ Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vul
 - Lien : https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/
 
 Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement
-
-## Multiples vulnérabilités dans les produits VMware (25 novembre 2026)
-- Source : CERT-FR (avis) (25/11/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/
-
-De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.
 
