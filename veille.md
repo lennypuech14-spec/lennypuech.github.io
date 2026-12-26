@@ -1,4 +1,4 @@
-# Veille du 25/12/2026 : ransomwares et résilience
+# Veille du 26/12/2026 : ransomwares et résilience
 
 ## ScyllaDB Cloud Breach Exposes Customer Data and Source Code
 - Source : SecurityWeek (24/12/2026)
@@ -62,13 +62,6 @@ The Department of Justice (DOJ) today unsealed an indictment against two French 
 - Lien : https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/
 
 ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .
-
-## Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
-- Source : The Hacker News (19/12/2026)
-- Pertinence : 3
-- Lien : https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of 
 
 ## Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)
 - Source : CERT-FR (alertes) (18/12/2026)
