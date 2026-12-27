@@ -1,21 +1,21 @@
 {
-  "maj": "2026-12-26T12:01:44.967419+00:00",
+  "maj": "2026-12-27T12:16:05.943761+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "resume": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "date": "2026-12-26T11:49:38-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
     {
       "titre": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
       "lien": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
       "resume": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
       "date": "2026-12-24T12:19:04+00:00",
       "source": "SecurityWeek",
-      "score": 2
-    },
-    {
-      "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "resume": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "date": "2026-12-23T04:34:17-05:00",
-      "source": "BleepingComputer",
       "score": 2
     },
     {

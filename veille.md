@@ -1,4 +1,11 @@
-# Veille du 26/12/2026 : ransomwares et résilience
+# Veille du 27/12/2026 : ransomwares et résilience
+
+## Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+- Source : BleepingComputer (26/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+
+Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
 
 ## ScyllaDB Cloud Breach Exposes Customer Data and Source Code
 - Source : SecurityWeek (24/12/2026)
@@ -6,13 +13,6 @@
 - Lien : https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
 
 A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
-
-## ServiceNow warns of AI Platform zero-day exploited in attacks
-- Source : BleepingComputer (23/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
-
-ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]
 
 ## WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats
 - Source : The Hacker News (23/12/2026)
