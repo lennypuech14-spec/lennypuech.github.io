@@ -1,7 +1,31 @@
 {
-  "maj": "2026-12-27T12:16:05.943761+00:00",
+  "maj": "2026-12-28T14:58:51.020360+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "lien": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "resume": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
+      "date": "2026-12-28T15:01:00+01:00",
+      "source": "The Register (sécurité)",
+      "score": 2
+    },
+    {
+      "titre": "Academic publishing giant Springer Nature hit by cyberattack",
+      "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "resume": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "date": "2026-12-28T07:23:41-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "lien": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "resume": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+      "date": "2026-12-28T09:57:23+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
     {
       "titre": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -161,22 +185,6 @@
       "date": "2026-12-14T18:10:38+01:00",
       "source": "The Register (sécurité)",
       "score": 4
-    },
-    {
-      "titre": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-      "lien": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-      "resume": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-      "date": "2026-12-14T15:31:00+01:00",
-      "source": "The Register (sécurité)",
-      "score": 5
-    },
-    {
-      "titre": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
-      "lien": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
-      "resume": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
-      "date": "2026-12-14T13:34:00+01:00",
-      "source": "The Register (sécurité)",
-      "score": 2
     },
     {
       "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",

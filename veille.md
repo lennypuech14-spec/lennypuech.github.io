@@ -1,4 +1,25 @@
-# Veille du 27/12/2026 : ransomwares et résilience
+# Veille du 28/12/2026 : ransomwares et résilience
+
+## Hollywood-style cyberattacks became a reality in 2026, thanks to AI
+- Source : The Register (sécurité) (28/12/2026)
+- Pertinence : 2
+- Lien : https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
+
+'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg
+
+## Academic publishing giant Springer Nature hit by cyberattack
+- Source : BleepingComputer (28/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/
+
+Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]
+
+## UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack
+- Source : SecurityWeek (28/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/
+
+The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .
 
 ## Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
 - Source : BleepingComputer (26/12/2026)
@@ -139,20 +160,6 @@ From break-in to webshell and SYSTEM-level execution in under 13 hours
 - Lien : https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
 
 Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course
-
-## Microsoft's NemesIIS nightmare deepens as ransomware crews pile in
-- Source : The Register (sécurité) (14/12/2026)
-- Pertinence : 5
-- Lien : https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408
-
-Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw
-
-## UK nuclear fusion agency pulls plug on Microsoft services after cyberattack
-- Source : The Register (sécurité) (14/12/2026)
-- Pertinence : 2
-- Lien : https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366
-
-Britain's national fusion lab says incident is contained, but full extent of breach remains unclear
 
 ## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
 - Source : CERT-FR (avis) (11/12/2026)
