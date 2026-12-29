@@ -1,4 +1,60 @@
-# Veille du 28/12/2026 : ransomwares et résilience
+# Veille du 29/12/2026 : ransomwares et résilience
+
+## New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
+- Source : The Hacker News (29/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
+
+A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs i
+
+## Cyberattaques bancaires : ZATAZ lance son observatoire
+- Source : ZATAZ (29/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/
+
+Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur ZATAZ.COM .
+
+## Industrial Automation Giant Phoenix Contact Hit by Cyberattack
+- Source : SecurityWeek (29/12/2026)
+- Pertinence : 7
+- Lien : https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/
+
+The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .
+
+## Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
+- Source : The Hacker News (29/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
+
+A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical fun
+
+## Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers
+- Source : The Hacker News (29/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
+
+Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatche
+
+## HaloPSA urges self-hosted users to go offline amid zero-day attacks
+- Source : BleepingComputer (28/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+
+Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]
+
+## Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic
+- Source : The Hacker News (28/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
+
+Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated
+
+## Cyberattaque : les aéroports de la Côte d’Azur touchés
+- Source : ZATAZ (28/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/
+
+Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur ZATAZ.COM .
 
 ## Hollywood-style cyberattacks became a reality in 2026, thanks to AI
 - Source : The Register (sécurité) (28/12/2026)
@@ -28,61 +84,12 @@ The company said “limited information” about some customers was accessed and
 
 Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
 
-## ScyllaDB Cloud Breach Exposes Customer Data and Source Code
-- Source : SecurityWeek (24/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
-
-A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .
-
-## WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats
-- Source : The Hacker News (23/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html
-
-WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. 
-
-## U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
-- Source : The Hacker News (22/12/2026)
-- Pertinence : 2
-- Lien : https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
-
-The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 2
-
-## Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
-- Source : The Hacker News (22/12/2026)
-- Pertinence : 3
-- Lien : https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
-
-Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when p
-
-## ShinyHunters : les révélations de la justice néerlandaise
-- Source : ZATAZ (21/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/
-
-ShinyHunters : un "chef" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .
-
-## Cyberattaque : les données d’AlphaTango dérobées
-- Source : ZATAZ (21/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/alphatango/
-
-AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .
-
 ## Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
 - Source : Krebs on Security (21/12/2026)
 - Pertinence : 2
 - Lien : https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
 
 The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Net
-
-## ShinyHunters : deux Français inculpés aux États-Unis
-- Source : ZATAZ (21/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/
-
-ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .
 
 ## Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)
 - Source : CERT-FR (alertes) (18/12/2026)
@@ -153,13 +160,6 @@ CISA adds CVE-2026-123903 to Known Exploited Vulns list
 - Lien : https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
 
 From break-in to webshell and SYSTEM-level execution in under 13 hours
-
-## Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'
-- Source : The Register (sécurité) (14/12/2026)
-- Pertinence : 4
-- Lien : https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494
-
-Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course
 
 ## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
 - Source : CERT-FR (avis) (11/12/2026)
