@@ -1,4 +1,67 @@
-# Veille du 29/12/2026 : ransomwares et résilience
+# Veille du 30/12/2026 : ransomwares et résilience
+
+## Wyoming Becomes Fourth State to Declare Cyber Emergency in December
+- Source : SecurityWeek (30/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/
+
+Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .
+
+## Cyberattaque : le site de l’Assemblée nationale défiguré
+- Source : ZATAZ (30/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/
+
+Cyberattaque contre l’Assemblée nationale : un défaçage interroge sur un possible lien avec le piratage du cadastre. Cet article Cyberattaque : le site de l’Assemblée nationale défiguré est apparu en premier sur ZATAZ.COM .
+
+## Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
+- Source : The Hacker News (30/12/2026)
+- Pertinence : 3
+- Lien : https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+
+An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management s
+
+## LEAKED.CX ferme après le vol de sa base de données
+- Source : ZATAZ (30/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/
+
+LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .
+
+## Hackers exploit critical RCE flaw in ByteDance AI agent
+- Source : BleepingComputer (29/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
+
+A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]
+
+## Gemini : du code de Google dérobé lors d’une cyberattaque
+- Source : ZATAZ (29/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/
+
+Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM .
+
+## France Alumni victime d’un vol de données personnelles
+- Source : ZATAZ (29/12/2026)
+- Pertinence : 2
+- Lien : https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/
+
+France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .
+
+## Wyoming declares state of emergency after flood of cyberattacks
+- Source : BleepingComputer (29/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
+
+The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]
+
+## Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
+- Source : The Hacker News (29/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+
+Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone c
 
 ## New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
 - Source : The Hacker News (29/12/2026)
@@ -6,20 +69,6 @@
 - Lien : https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
 
 A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs i
-
-## Cyberattaques bancaires : ZATAZ lance son observatoire
-- Source : ZATAZ (29/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/
-
-Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur ZATAZ.COM .
-
-## Industrial Automation Giant Phoenix Contact Hit by Cyberattack
-- Source : SecurityWeek (29/12/2026)
-- Pertinence : 7
-- Lien : https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/
-
-The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .
 
 ## Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages
 - Source : The Hacker News (29/12/2026)
@@ -35,13 +84,6 @@ A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source art
 
 Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatche
 
-## HaloPSA urges self-hosted users to go offline amid zero-day attacks
-- Source : BleepingComputer (28/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
-
-Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]
-
 ## Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic
 - Source : The Hacker News (28/12/2026)
 - Pertinence : 2
@@ -49,40 +91,12 @@ Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPS
 
 Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated
 
-## Cyberattaque : les aéroports de la Côte d’Azur touchés
-- Source : ZATAZ (28/12/2026)
-- Pertinence : 2
-- Lien : https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/
-
-Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur ZATAZ.COM .
-
 ## Hollywood-style cyberattacks became a reality in 2026, thanks to AI
 - Source : The Register (sécurité) (28/12/2026)
 - Pertinence : 2
 - Lien : https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
 
 'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg
-
-## Academic publishing giant Springer Nature hit by cyberattack
-- Source : BleepingComputer (28/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/
-
-Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]
-
-## UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack
-- Source : SecurityWeek (28/12/2026)
-- Pertinence : 2
-- Lien : https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/
-
-The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .
-
-## Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
-- Source : BleepingComputer (26/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
-
-Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
 
 ## Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
 - Source : Krebs on Security (21/12/2026)
@@ -160,13 +174,6 @@ CISA adds CVE-2026-123903 to Known Exploited Vulns list
 - Lien : https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
 
 From break-in to webshell and SYSTEM-level execution in under 13 hours
-
-## Vulnérabilité dans Microsoft Windows (11 décembre 2026)
-- Source : CERT-FR (avis) (11/12/2026)
-- Pertinence : 2
-- Lien : https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/
-
-Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.
 
 ## Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)
 - Source : CERT-FR (alertes) (10/12/2026)
