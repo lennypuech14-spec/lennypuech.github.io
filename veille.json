@@ -1,7 +1,55 @@
 {
-  "maj": "2026-12-30T13:17:52.993114+00:00",
+  "maj": "2026-12-31T13:36:27.570569+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
+    {
+      "titre": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "lien": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "resume": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared ",
+      "date": "2026-12-31T10:47:21+00:00",
+      "source": "SecurityWeek",
+      "score": 3
+    },
+    {
+      "titre": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "lien": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "resume": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "date": "2026-12-31T10:30:44+00:00",
+      "source": "SecurityWeek",
+      "score": 2
+    },
+    {
+      "titre": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "lien": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "resume": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar wi",
+      "date": "2026-12-31T14:21:31+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "resume": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "date": "2026-12-30T17:47:28-05:00",
+      "source": "BleepingComputer",
+      "score": 2
+    },
+    {
+      "titre": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "lien": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "resume": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An",
+      "date": "2026-12-30T20:37:26+05:30",
+      "source": "The Hacker News",
+      "score": 2
+    },
+    {
+      "titre": "Apache Software Foundation discloses breach, resets credentials",
+      "lien": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "date": "2026-12-30T08:58:29-05:00",
+      "source": "BleepingComputer",
+      "score": 3
+    },
     {
       "titre": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "lien": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",

@@ -1,4 +1,46 @@
-# Veille du 30/12/2026 : ransomwares et résilience
+# Veille du 31/12/2026 : ransomwares et résilience
+
+## In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+- Source : SecurityWeek (31/12/2026)
+- Pertinence : 3
+- Lien : https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+
+Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared 
+
+## Third VMware vCenter Flaw Flagged as Exploited in Two Months
+- Source : SecurityWeek (31/12/2026)
+- Pertinence : 2
+- Lien : https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+
+CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .
+
+## Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
+- Source : The Hacker News (31/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
+
+Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar wi
+
+## NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
+- Source : BleepingComputer (30/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
+
+The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]
+
+## Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls
+- Source : The Hacker News (30/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+
+UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An
+
+## Apache Software Foundation discloses breach, resets credentials
+- Source : BleepingComputer (30/12/2026)
+- Pertinence : 3
+- Lien : https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+
+The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
 
 ## Wyoming Becomes Fourth State to Declare Cyber Emergency in December
 - Source : SecurityWeek (30/12/2026)
