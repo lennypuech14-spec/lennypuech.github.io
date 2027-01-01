@@ -1,4 +1,39 @@
-# Veille du 31/12/2026 : ransomwares et résilience
+# Veille du 01/01/2027 : ransomwares et résilience
+
+## ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
+- Source : The Hacker News (01/01/2027)
+- Pertinence : 6
+- Lien : https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+
+Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing
+
+## Virginia declares state of emergency over escalating AI cyberattacks
+- Source : BleepingComputer (31/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
+
+Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]
+
+## Anthropic confirms failed cyberattacks amid Google AI breach
+- Source : BleepingComputer (31/12/2026)
+- Pertinence : 2
+- Lien : https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
+
+## Vail Resorts data breach exposed personal info of 8.9 million guests
+- Source : BleepingComputer (31/12/2026)
+- Pertinence : 3
+- Lien : https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]
+
+## ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
+- Source : The Hacker News (31/12/2026)
+- Pertinence : 2
+- Lien : https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+
+ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2
 
 ## In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
 - Source : SecurityWeek (31/12/2026)
@@ -70,13 +105,6 @@ An intruder gained access to some of the Apache Software Foundation's internal s
 
 LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .
 
-## Hackers exploit critical RCE flaw in ByteDance AI agent
-- Source : BleepingComputer (29/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
-
-A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]
-
 ## Gemini : du code de Google dérobé lors d’une cyberattaque
 - Source : ZATAZ (29/12/2026)
 - Pertinence : 2
@@ -90,13 +118,6 @@ Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemin
 - Lien : https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/
 
 France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .
-
-## Wyoming declares state of emergency after flood of cyberattacks
-- Source : BleepingComputer (29/12/2026)
-- Pertinence : 2
-- Lien : https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
-
-The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]
 
 ## Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
 - Source : The Hacker News (29/12/2026)
@@ -209,13 +230,6 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
 - Lien : https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
 
 CISA adds CVE-2026-123903 to Known Exploited Vulns list
-
-## Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw
-- Source : The Register (sécurité) (14/12/2026)
-- Pertinence : 3
-- Lien : https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
-
-From break-in to webshell and SYSTEM-level execution in under 13 hours
 
 ## Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)
 - Source : CERT-FR (alertes) (10/12/2026)
