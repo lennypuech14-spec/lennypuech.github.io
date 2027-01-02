@@ -1,4 +1,4 @@
-# Veille du 01/01/2027 : ransomwares et résilience
+# Veille du 02/01/2027 : ransomwares et résilience
 
 ## ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
 - Source : The Hacker News (01/01/2027)
@@ -75,7 +75,7 @@ UniFi has released security updates to address 10 security flaws in UniFi OS, in
 - Pertinence : 3
 - Lien : https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
 
-The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
+The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]
 
 ## Wyoming Becomes Fourth State to Declare Cyber Emergency in December
 - Source : SecurityWeek (30/12/2026)

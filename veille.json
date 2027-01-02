@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T14:04:30.915210+00:00",
+  "maj": "2027-01-02T12:44:14.095169+00:00",
   "sujet": "Ransomwares et résilience des infrastructures",
   "articles": [
     {
@@ -85,7 +85,7 @@
     {
       "titre": "Apache Software Foundation discloses breach, resets credentials",
       "lien": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "date": "2026-12-30T08:58:29-05:00",
       "source": "BleepingComputer",
       "score": 3
